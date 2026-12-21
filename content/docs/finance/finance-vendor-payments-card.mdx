@@ -1,0 +1,94 @@
+---
+title: Vendor Payments Card - Accounts Payable
+description: Monitor vendor payments and supplier invoices. Track payables and payment timing.
+---
+
+# Finance Vendor Payments Card
+The Finance Vendor Payments Card displays upcoming vendor payments and payment history, helping businesses manage their payables efficiently.
+
+## Preview
+<VectorMotionBlock group="finance" bid="VendorPaymentsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-vendor-payments-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-vendor-payments-card.tsx" title="Finance Vendor Payments Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    percentage: {
+      description: 'The percentage value for display.',
+      type: 'string' 
+    },
+    statusLabel: {
+      type: 'string' 
+    },
+    vendors: {
+      type: 'Vendor[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "amount": {
+                  "type": "string",
+                  "optional": false
+            },
+            "status": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'PaymentData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    },
+    healthLabel: {
+      type: 'string' 
+    },
+    healthStatus: {
+      type: 'string' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying vendor payment information with animated visualizations and dark mode support.

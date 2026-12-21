@@ -1,0 +1,69 @@
+﻿---
+title: Oncology Infusion Card - Cancer Treatment
+description: Monitor oncology chemotherapy infusion schedules. Track cancer treatment sessions and patient outcomes.
+---
+
+# Oncology Infusion Card
+The Oncology Infusion Card Track oncology infusion center schedules and treatment status.
+
+## Preview
+<VectorMotionBlock group="medical" bid="OncologyInfusionCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/oncology-infusion-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/oncology-infusion-card.tsx" title="Oncology Infusion Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    occupancyRate: {
+      type: 'string' 
+    },
+    pharmacyWaitTime: {
+      description: 'The pharmacy wait time in minutes.',
+      type: 'string' 
+    },
+    mixingProgress: {
+      description: 'The progress of mixing in percentage.',
+      type: 'number' 
+    },
+    chairs: {
+      description: 'Array of chair/infusion station data.',
+      type: 'InfusionChair[]' ,
+      schema: {
+            "id": {
+                  "type": "number",
+                  "optional": false
+            },
+            "status": {
+                  "type": "'occupied' | 'available'",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

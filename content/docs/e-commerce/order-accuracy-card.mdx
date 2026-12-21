@@ -1,0 +1,64 @@
+﻿---
+title: Order Accuracy Card - Quality Metrics
+description: Monitor order accuracy rates and fulfillment quality. Track picking and packing errors to improve order quality.
+---
+
+# Order Accuracy Card
+The Order Accuracy Card Track fulfillment accuracy and error rates.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="OrderAccuracyCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/order-accuracy-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/order-accuracy-card.tsx" title="Order Accuracy Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    overallAccuracy: {
+      description: 'The overall accuracy percentage.',
+      type: 'string' 
+    },
+    metrics: {
+      type: 'Metric[]' ,
+      schema: {
+            "metric": {
+                  "type": "string",
+                  "optional": false
+            },
+            "rate": {
+                  "type": "number",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

@@ -1,0 +1,67 @@
+﻿---
+title: Clinical Trials Card - Research Management
+description: Monitor clinical trial enrollment and participant progress. Track study milestones and trial outcomes.
+---
+
+# Clinical Trials Card
+The Clinical Trials Card Track clinical trial enrollment, progress, and participant status.
+
+## Preview
+<VectorMotionBlock group="medical" bid="ClinicalTrialsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/clinical-trials-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/clinical-trials-card.tsx" title="Clinical Trials Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    activeCount: {
+      type: 'number' 
+    },
+    closingCount: {
+      type: 'number' 
+    },
+    trials: {
+      type: 'TrialData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "progress": {
+                  "type": "number",
+                  "optional": false
+            },
+            "status": {
+                  "type": "'active' | 'recruiting' | 'closing' | 'completed'",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

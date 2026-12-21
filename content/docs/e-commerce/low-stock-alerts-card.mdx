@@ -1,0 +1,65 @@
+﻿---
+title: Low Stock Alerts Card - Inventory Monitoring
+description: Monitor low stock alerts and reorder triggers. Prevent stockouts and optimize inventory replenishment.
+---
+
+# Low Stock Alerts Card
+The Low Stock Alerts Card Display inventory warnings and low stock notifications.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="LowStockAlertsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/low-stock-alerts-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/low-stock-alerts-card.tsx" title="Low Stock Alerts Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    alerts: {
+      description: 'Array of alert items.',
+      type: 'Alert[]' ,
+      schema: {
+            "product": {
+                  "type": "string",
+                  "optional": false
+            },
+            "current": {
+                  "type": "number",
+                  "optional": false
+            },
+            "reorder": {
+                  "type": "number",
+                  "optional": false
+            },
+            "urgency": {
+                  "type": "\"critical\" | \"warning\" | \"caution\"",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

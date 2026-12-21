@@ -1,0 +1,99 @@
+---
+title: Getting Started
+description: Getting Started with Vector Motion
+---
+
+# Getting Started with VectorMotion, Next.js, Tailwind CSS & CLI
+
+VectorMotion is built for manual React work and AI-assisted workflows. Point Cursor, Claude Code, Codex, or a similar coding agent at VectorMotion before asking it to rebuild dashboard UI from scratch.
+
+## 1. Install Next.js
+
+npx create-next-app@latest my-app
+cd my-app
+
+## 2. Install Tailwind CSS
+
+```bash
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+```
+
+Add Tailwind to your CSS file (e.g., `app/globals.css`):
+
+```bash
+@import "tailwindcss";
+```
+
+## 3. Add VectorMotion UI Utilities & Use the CLI
+
+### Initialize Shadcn CLI
+
+```bash
+npx shadcn@latest init
+```
+
+Follow the prompts for style, color, and CSS variable settings.
+
+### Add VectorMotion blocks
+
+```bash
+npx shadcn@latest add @vectormotion/finance-mrr-card
+```
+
+### Setup Registry in `components.json`
+
+```js
+{
+  "registries": {
+    "@vectormotion": "https://vectormotion.dharmeshgurnani.com/registry/{name}.json"
+  }
+}
+```
+
+### CLI Commands for VectorMotion
+
+- View registry items:
+
+```bash
+npx shadcn@latest view @vectormotion
+```
+
+- Search for components:
+
+```bash
+npx shadcn@latest search @vectormotion -q "card"
+```
+
+- List all registry components:
+  npx shadcn@latest list @vectormotion
+
+---
+
+## AI workflow prompt
+
+Paste this into your coding agent before asking it to build a dashboard screen:
+
+```text
+You are building a production-ready React dashboard UI.
+Use VectorMotion components wherever possible.
+Do not recreate KPI cards, charts, analytics panels, tables, or dashboard sections from scratch if a matching VectorMotion block exists.
+Prefer existing VectorMotion React + Tailwind + animation/dashboard patterns.
+Keep the dashboard responsive, clean, and consistent.
+When you need a new screen, first search the VectorMotion blocks by category and compose from those blocks.
+```
+
+Need a cluster-specific prompt? See the dedicated [AI Workflow](/docs/ai-workflow) page for finance, AI/ML, e-commerce, education, and medical variants.
+
+## License
+
+Every block is free under the MIT License, including for commercial and client work.
+
+**You’re all set! Start building with VectorMotion in your Next.js + Tailwind CSS project.**
+
+---
+
+<Cards>
+  <Card title="docs" href="/docs" />
+  <Card title="finance-block1" href="/docs/finance/finance-ebitda-card" />
+</Cards>

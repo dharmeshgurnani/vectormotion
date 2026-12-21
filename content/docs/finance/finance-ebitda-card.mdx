@@ -1,0 +1,112 @@
+---
+title: EBITDA Card - Financial Performance
+description: Monitor EBITDA and operating profitability metrics. Track earnings before interest, taxes, depreciation, and amortization.
+params:
+  isInteractive:
+    type: boolean
+    description: Monitor EBITDA and operating profitability metrics. Track earnings before interest, taxes, depreciation, and amortization.
+    default: true
+  className:
+    type: string
+    description: Monitor EBITDA and operating profitability metrics. Track earnings before interest, taxes, depreciation, and amortization.
+  label:
+    type: string
+    description: Monitor EBITDA and operating profitability metrics. Track earnings before interest, taxes, depreciation, and amortization.
+    default: "EBITDA"
+  amount:
+    type: string
+    description: Monitor EBITDA and operating profitability metrics. Track earnings before interest, taxes, depreciation, and amortization.
+    default: "$420.5k"
+  periodLabel:
+    type: string
+    description: Monitor EBITDA and operating profitability metrics. Track earnings before interest, taxes, depreciation, and amortization.
+    default: "Adj. TTM"
+  trendData:
+    type: TrendData[]
+    description: Monitor EBITDA and operating profitability metrics. Track earnings before interest, taxes, depreciation, and amortization.
+  revenue:
+    type: string
+    description: Monitor EBITDA and operating profitability metrics. Track earnings before interest, taxes, depreciation, and amortization.
+    default: "$2.1M"
+  cogs:
+    type: string
+    description: Monitor EBITDA and operating profitability metrics. Track earnings before interest, taxes, depreciation, and amortization.
+    default: "-$840k"
+  opex:
+    type: string
+    description: Monitor EBITDA and operating profitability metrics. Track earnings before interest, taxes, depreciation, and amortization.
+    default: "-$735k"
+  margin:
+    type: string
+    description: Monitor EBITDA and operating profitability metrics. Track earnings before interest, taxes, depreciation, and amortization.
+    default: "20%"
+---
+
+# Finance EBITDA Card
+The Finance EBITDA Card displays EBITDA metrics, a key indicator of operational profitability and financial performance.
+
+## Preview
+<VectorMotionBlock group="finance" bid="EBITDACard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-ebitda-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-ebitda-card.tsx" title="Finance EBITDA Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    amount: {
+      type: 'string' 
+    },
+    periodLabel: {
+      type: 'string' 
+    },
+    trendData: {
+      type: 'TrendData[]' ,
+      schema: {
+            "month": {
+                  "type": "string",
+                  "optional": false
+            },
+            "val": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    },
+    revenue: {
+      type: 'string' 
+    },
+    cogs: {
+      type: 'string' 
+    },
+    opex: {
+      type: 'string' 
+    },
+    margin: {
+      type: 'string' 
+    }
+  }}
+/>

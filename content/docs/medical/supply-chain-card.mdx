@@ -1,0 +1,69 @@
+﻿---
+title: Supply Chain Card - Medical Supplies
+description: Monitor medical supply chain and inventory. Track supply availability and procurement efficiency.
+---
+
+# Supply Chain Card
+The Supply Chain Card Track medical supply inventory levels and ordering status.
+
+## Preview
+<VectorMotionBlock group="medical" bid="SupplyChainCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/supply-chain-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/supply-chain-card.tsx" title="Supply Chain Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    items: {
+      type: 'SupplyItem[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "level": {
+                  "type": "number",
+                  "optional": false
+            },
+            "status": {
+                  "type": "'ok' | 'warning'",
+                  "optional": false
+            }
+      }
+    },
+    deliveryName: {
+      description: 'The name of the delivery.',
+      type: 'string' 
+    },
+    deliveryEta: {
+      description: 'The estimated arrival time for delivery.',
+      type: 'string' 
+    }
+  }}
+/>

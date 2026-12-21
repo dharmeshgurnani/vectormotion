@@ -1,0 +1,82 @@
+﻿---
+title: Staff Availability Card - Staffing Management
+description: Monitor staff availability and scheduling. Track shift coverage and staffing adequacy.
+---
+
+# Staff Availability Card
+The Staff Availability Card Monitor healthcare staff availability and scheduling.
+
+## Preview
+<VectorMotionBlock group="medical" bid="StaffAvailabilityCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/staff-availability-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/staff-availability-card.tsx" title="Staff Availability Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    extraStaffCount: {
+      description: 'The count of extra staff.',
+      type: 'number' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'StaffData[]' ,
+      schema: {
+            "role": {
+                  "type": "string",
+                  "optional": false
+            },
+            "label": {
+                  "type": "string",
+                  "optional": false
+            },
+            "percent": {
+                  "type": "number",
+                  "optional": false
+            },
+            "status": {
+                  "type": "string",
+                  "optional": false
+            },
+            "icon": {
+                  "type": "LucideIcon",
+                  "optional": false
+            },
+            "barColor": {
+                  "type": "string",
+                  "optional": false
+            },
+            "statusColor": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

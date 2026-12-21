@@ -1,0 +1,56 @@
+﻿---
+title: Palliative Care Card - End-of-Life Care
+description: Monitor palliative care programs and patient comfort. Track end-of-life care quality and patient/family satisfaction.
+---
+
+# Palliative Care Card
+The Palliative Care Card Monitor palliative care patient status and comfort measures.
+
+## Preview
+<VectorMotionBlock group="medical" bid="PalliativeCareCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/palliative-care-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/palliative-care-card.tsx" title="Palliative Care Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    activePatients: {
+      description: 'The count of active patients.',
+      type: 'number' 
+    },
+    newPatients: {
+      description: 'The count of new patients.',
+      type: 'number' 
+    },
+    avgLengthOfStay: {
+      description: 'The average length of stay.',
+      type: 'string' 
+    }
+  }}
+/>

@@ -1,0 +1,85 @@
+---
+title: Monthly Recurring Revenue Card - Subscription Metrics
+description: Monitor monthly recurring revenue and subscription growth. Track MRR trends and revenue stability.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "MRR Growth"
+  amount:
+    type: string
+    description: 'The MRR amount.'
+    default: "$71.2k"
+  growth:
+    type: string
+    description: 'The growth percentage.'
+    default: "+12.8%"
+  data:
+    type: MRRData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance MRR Card
+The Finance MRR Card presents Monthly Recurring Revenue growth trends with a bar chart visualization, helping SaaS and subscription businesses monitor their recurring revenue performance over time.
+
+## Preview
+<VectorMotionBlock group="finance" bid="MRRCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-mrr-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-mrr-card.tsx" title="Finance MRR Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    amount: {
+      type: 'string' 
+    },
+    growth: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'MRRData[]' ,
+      schema: {
+            "month": {
+                  "type": "string",
+                  "optional": false
+            },
+            "val": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

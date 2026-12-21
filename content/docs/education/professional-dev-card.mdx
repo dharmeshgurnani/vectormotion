@@ -1,0 +1,67 @@
+---
+title: Professional Development Card - Staff Training
+description: Track teacher professional development and training progress. Monitor staff development and certification requirements.
+---
+
+# Professional Development Card
+The Professional Development Card displays professional development hours completed toward certification requirements with progress tracking.
+
+## Preview
+<VectorMotionBlock group="education" bid="ProfessionalDevCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/professional-dev-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/professional-dev-card.tsx" title="Professional Development Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps educators track their professional development progress toward certification and continuing education requirements.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    deadline: {
+      description: 'The deadline date or time for the item.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'DevData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "hours": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

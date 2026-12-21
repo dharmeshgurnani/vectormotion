@@ -1,0 +1,72 @@
+---
+title: Working Capital Card - Operating Capital
+description: Monitor working capital and operational funding. Track current assets and short-term financial health.
+---
+
+# Finance Working Capital Card
+The Finance Working Capital Card displays working capital metrics, measuring the company's operational liquidity and short-term financial health.
+
+## Preview
+<VectorMotionBlock group="finance" bid="WorkingCapitalCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-working-capital-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-working-capital-card.tsx" title="Finance Working Capital Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    assets: {
+      type: 'number' 
+    },
+    liabilities: {
+      type: 'number' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'CapitalData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    },
+    healthStatus: {
+      type: 'string' 
+    },
+    ratioLabel: {
+      type: 'string' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying working capital data with animated visualizations and dark mode support.

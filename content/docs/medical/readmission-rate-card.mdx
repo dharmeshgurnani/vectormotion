@@ -1,0 +1,74 @@
+﻿---
+title: Readmission Rate Card - Patient Outcomes
+description: Monitor readmission rates and care quality. Track 30-day readmissions and preventable readmissions.
+---
+
+# Readmission Rate Card
+The Readmission Rate Card Monitor 30-day hospital readmission rates.
+
+## Preview
+<VectorMotionBlock group="medical" bid="ReadmissionRateCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/readmission-rate-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/readmission-rate-card.tsx" title="Readmission Rate Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    currentRate: {
+      description: 'The current rate value.',
+      type: 'string' 
+    },
+    trendValue: {
+      description: 'The trend value for analysis.',
+      type: 'string' 
+    },
+    trendLabel: {
+      description: 'Label for trend information.',
+      type: 'string' 
+    },
+    targetRate: {
+      description: 'The target rate value.',
+      type: 'number' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ReadmissionData[]' ,
+      schema: {
+            "month": {
+                  "type": "string",
+                  "optional": false
+            },
+            "rate": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

@@ -1,0 +1,67 @@
+---
+title: At-Risk Students Card - Student Support
+description: Identify and track at-risk students needing intervention. Monitor academic warning flags and support program effectiveness.
+---
+
+# At Risk Students Card
+The At Risk Students Card displays students who may need intervention, showing the reason for concern (attendance, grades, etc.).
+
+## Preview
+<VectorMotionBlock group="education" bid="AtRiskStudentsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/at-risk-students-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/at-risk-students-card.tsx" title="At Risk Students Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps educators quickly identify students who may need additional support or intervention, enabling proactive assistance.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    total: {
+      description: 'The total count of items.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'RiskData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

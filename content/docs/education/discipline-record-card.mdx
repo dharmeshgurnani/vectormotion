@@ -1,0 +1,62 @@
+---
+title: Discipline Record Card - Student Conduct
+description: Monitor student discipline records and conduct metrics. Track behavioral incidents and intervention effectiveness.
+---
+
+# Discipline Record Card
+The Discipline Record Card displays student conduct and discipline record status, showing incidents and overall behavior rating.
+
+## Preview
+<VectorMotionBlock group="education" bid="DisciplineRecordCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/discipline-record-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/discipline-record-card.tsx" title="Discipline Record Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps track student behavior and conduct records, providing a clear view of disciplinary status.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    statusLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'DisciplineData[]' ,
+      schema: {
+            "month": {
+                  "type": "string",
+                  "optional": false
+            },
+            "incidents": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

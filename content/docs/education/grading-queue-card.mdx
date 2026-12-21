@@ -1,0 +1,75 @@
+---
+title: Grading Queue Card - Teacher Workflow
+description: Track pending assignments for grading and teacher workflow. Monitor grading progress and due dates.
+---
+
+# Grading Queue Card
+The Grading Queue Card displays pending grading assignments with due dates and provides quick access to start grading.
+
+## Preview
+<VectorMotionBlock group="education" bid="GradingQueueCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/grading-queue-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/grading-queue-card.tsx" title="Grading Queue Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps teachers manage their grading workload by displaying pending assignments and their due dates.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    totalPending: {
+      description: 'The total number of pending items.',
+      type: 'string' 
+    },
+    pendingLabel: {
+      description: 'Label for pending items.',
+      type: 'string' 
+    },
+    dueDate: {
+      description: 'The due date for the item.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'GradingData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

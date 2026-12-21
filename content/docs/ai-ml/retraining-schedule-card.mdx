@@ -1,0 +1,69 @@
+---
+title: Retraining Schedule Card - Model Maintenance
+description: Track machine learning model retraining schedules and intervals. Monitor model staleness and plan proactive model updates.
+---
+
+# Retraining Schedule Card
+The Retraining Schedule Card displays upcoming and past model retraining schedules, helping teams maintain model freshness and performance.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="RetrainingScheduleCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/retraining-schedule-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/retraining-schedule-card.tsx" title="Retraining Schedule Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ScheduleData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    },
+    timeLeft: {
+      type: 'string' 
+    },
+    nextJobSchedule: {
+      type: 'string' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying retraining schedule information with animated visualizations and dark mode support.

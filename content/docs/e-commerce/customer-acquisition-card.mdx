@@ -1,0 +1,47 @@
+﻿---
+title: Customer Acquisition Card - Growth Metrics
+description: Monitor customer acquisition cost (CAC) and new customer growth. Track marketing ROI and customer acquisition channel performance.
+---
+
+# Customer Acquisition Card
+The Customer Acquisition Card Monitor customer acquisition cost and metrics.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="CustomerAcquisitionCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/customer-acquisition-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/customer-acquisition-card.tsx" title="Customer Acquisition Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    cost: {
+      description: 'The cost value.',
+      type: 'string' 
+    },
+    change: {
+      type: 'number' 
+    }
+  }}
+/>

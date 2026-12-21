@@ -1,0 +1,75 @@
+---
+title: Peer Review Card - Collaborative Learning
+description: Track peer review submissions and assessment completion. Monitor student feedback and collaborative learning activities.
+---
+
+# Peer Review Card
+The Peer Review Card displays average peer review ratings for group projects with feedback quotes.
+
+## Preview
+<VectorMotionBlock group="education" bid="PeerReviewCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/peer-review-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/peer-review-card.tsx" title="Peer Review Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps students and teachers track peer review feedback for collaborative projects and group work.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    ratingValue: {
+      description: 'The rating value.',
+      type: 'number' 
+    },
+    maxRating: {
+      description: 'The maximum rating value.',
+      type: 'number' 
+    },
+    comment: {
+      description: 'The comment or feedback text.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ReviewData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

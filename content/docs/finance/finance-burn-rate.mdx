@@ -1,0 +1,72 @@
+---
+title: Finance Burn Rate
+description: Track your business’s monthly cash burn and runway with this interactive Finance Burn Rate component
+---
+
+# Finance Burn Rate
+The Finance Burn Rate page presents a Cash Runway Tracker component that summarizes monthly spending and cash runway left. This visual tool helps teams understand their financial health, forecast sustainability, and make data-driven business decisions.
+
+## Preview
+<VectorMotionBlock group="finance" bid="BurnRateBlock" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-burn-rate.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-burn-rate.tsx" title="Finance Burn Rate" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    currentBurn: {
+      type: 'string' 
+    },
+    trend: {
+      type: 'string' 
+    },
+    runway: {
+      type: 'string' 
+    },
+    runwayLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'BurnData[]' ,
+      schema: {
+            "month": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

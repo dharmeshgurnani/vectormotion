@@ -1,0 +1,69 @@
+﻿---
+title: Search Analytics Card - Search Performance
+description: Monitor site search performance and query analytics. Track search trends and improve discoverability.
+---
+
+# Search Analytics Card
+The Search Analytics Card Analyze site search behavior and popular queries.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="SearchAnalyticsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/search-analytics-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/search-analytics-card.tsx" title="Search Analytics Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    totalSearches: {
+      description: 'The total number of searches.',
+      type: 'string' 
+    },
+    searches: {
+      description: 'Array of search query data.',
+      type: 'SearchQuery[]' ,
+      schema: {
+            "query": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            },
+            "results": {
+                  "type": "number",
+                  "optional": false
+            },
+            "clickRate": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

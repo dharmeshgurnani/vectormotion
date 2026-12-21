@@ -1,0 +1,92 @@
+---
+title: Investment Card - Investment Portfolio
+description: Monitor investment portfolio and asset allocation. Track investment returns and performance.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Investment Growth"
+  totalValue:
+    type: string
+    description: 'The total value of the investment.'
+    default: "$24.6k"
+  change:
+    type: string
+    description: 'The change in investment value.'
+    default: "12.5%"
+  ytdReturn:
+    type: string
+    description: 'The year-to-date return.'
+    default: "+$2,780"
+  data:
+    type: InvestmentData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance Investment Card
+The Finance Investment Card displays investment holdings and performance metrics, helping investors monitor their investment portfolio.
+
+## Preview
+<VectorMotionBlock group="finance" bid="InvestmentCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-investment-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-investment-card.tsx" title="Finance Investment Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    totalValue: {
+      type: 'string' 
+    },
+    change: {
+      type: 'string' 
+    },
+    ytdReturn: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'InvestmentData[]' ,
+      schema: {
+            "month": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

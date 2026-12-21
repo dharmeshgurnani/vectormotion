@@ -1,0 +1,64 @@
+﻿---
+title: Active Users Card - Real-time Traffic Analytics
+description: Track active users, concurrent visitors, and real-time traffic patterns. Monitor user engagement and session activity on your e-commerce platform.
+---
+
+# Active Users Card
+The Active Users Card Track real-time active user activity.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="ActiveUsersCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/active-users-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/active-users-card.tsx" title="Active Users Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    currentValue: {
+      type: 'string' 
+    },
+    valueDescription: {
+      description: 'Description of the primary value.',
+      type: 'string' 
+    },
+    timeData: {
+      description: 'Array of time-based data points.',
+      type: 'TimeData[]' ,
+      schema: {
+            "time": {
+                  "type": "string",
+                  "optional": false
+            },
+            "users": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

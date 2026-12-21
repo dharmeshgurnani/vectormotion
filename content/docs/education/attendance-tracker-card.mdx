@@ -1,0 +1,67 @@
+---
+title: Attendance Tracker Card - Student Attendance
+description: Monitor student attendance records and participation. Track attendance trends and identify chronic absenteeism.
+---
+
+# Attendance Tracker Card
+The Attendance Tracker Card displays current semester attendance percentage with a visual circular progress indicator and attendance streak information.
+
+## Preview
+<VectorMotionBlock group="education" bid="AttendanceTrackerCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/attendance-tracker-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/attendance-tracker-card.tsx" title="Attendance Tracker Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component provides a clear visual representation of attendance metrics, helping track student presence and identify attendance patterns.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    average: {
+      description: 'The average value or score.',
+      type: 'string' 
+    },
+    averageLabel: {
+      description: 'Label describing the average value.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'AttendanceData[]' ,
+      schema: {
+            "day": {
+                  "type": "string",
+                  "optional": false
+            },
+            "present": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

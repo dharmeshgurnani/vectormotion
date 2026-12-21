@@ -1,0 +1,77 @@
+﻿---
+title: SKU Analytics Card - Product Variant Analysis
+description: Analyze SKU-level performance and variant sales. Track product variations and inventory by SKU.
+---
+
+# SKU Analytics Card
+The SKU Analytics Card Analyze SKU-level performance and insights.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="SkuAnalyticsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/sku-analytics-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/sku-analytics-card.tsx" title="SKU Analytics Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    totalSKUs: {
+      description: 'The total number of SKUs.',
+      type: 'string' 
+    },
+    avgMargin: {
+      description: 'The average margin percentage.',
+      type: 'string' 
+    },
+    skus: {
+      description: 'Array of SKU data.',
+      type: 'Sku[]' ,
+      schema: {
+            "sku": {
+                  "type": "string",
+                  "optional": false
+            },
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "velocity": {
+                  "type": "\"fast\" | \"medium\" | \"slow\"",
+                  "optional": false
+            },
+            "sales": {
+                  "type": "number",
+                  "optional": false
+            },
+            "margin": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

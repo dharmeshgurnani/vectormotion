@@ -1,0 +1,65 @@
+﻿---
+title: Warehouse Capacity Card - Storage Management
+description: Monitor warehouse capacity and space utilization. Optimize storage efficiency and expansion planning.
+---
+
+# Warehouse Capacity Card
+The Warehouse Capacity Card Monitor storage utilization and warehouse capacity.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="WarehouseCapacityCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/warehouse-capacity-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/warehouse-capacity-card.tsx" title="Warehouse Capacity Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    warehouses: {
+      description: 'Array of warehouse data.',
+      type: 'WarehouseData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "used": {
+                  "type": "number",
+                  "optional": false
+            },
+            "total": {
+                  "type": "number",
+                  "optional": false
+            },
+            "location": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

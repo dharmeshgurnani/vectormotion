@@ -1,0 +1,71 @@
+---
+title: Confusion Matrix Card - ML Model Performance
+description: Visualize ML model classification performance with confusion matrices. Analyze true positives, false positives, and model accuracy metrics interactively.
+---
+
+# Confusion Matrix Card
+The Confusion Matrix Card displays a confusion matrix visualization showing true positives, false positives, true negatives, and false negatives for classification model evaluation.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="ConfusionMatrixCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/confusion-matrix-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/confusion-matrix-card.tsx" title="Confusion Matrix Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'MatrixData[]' ,
+      schema: {
+            "x": {
+                  "type": "number",
+                  "optional": false
+            },
+            "y": {
+                  "type": "number",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "label": {
+                  "type": "string",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying confusion matrix data with animated visualizations and dark mode support.

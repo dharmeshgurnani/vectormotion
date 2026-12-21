@@ -1,0 +1,64 @@
+---
+title: Retry Count Card - Request Reliability
+description: Monitor retry counts and request reliability metrics. Track failed requests and retry patterns for system resilience analysis.
+---
+
+# Retry Count Card
+The Retry Count Card tracks the number of retry attempts for failed inference requests, helping teams identify reliability issues.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="RetryCountCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/retry-count-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/retry-count-card.tsx" title="Retry Count Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    retryCount: {
+      type: 'number' 
+    },
+    retryLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'RetryData[]' ,
+      schema: {
+            "hour": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    },
+    footerText: {
+      type: 'string' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying retry count metrics with animated visualizations and dark mode support.

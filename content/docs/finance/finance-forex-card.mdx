@@ -1,0 +1,75 @@
+---
+title: Forex Card - Foreign Exchange Trading
+description: Monitor foreign exchange rates and currency trading. Track FX exposure and hedging strategies.
+params:
+  isInteractive:
+    type: boolean
+    description: Monitor foreign exchange rates and currency trading. Track FX exposure and hedging strategies.
+    default: true
+  className:
+    type: string
+    description: Monitor foreign exchange rates and currency trading. Track FX exposure and hedging strategies.
+  label:
+    type: string
+    description: Monitor foreign exchange rates and currency trading. Track FX exposure and hedging strategies.
+    default: "Exchange Rates"
+  statusLabel:
+    type: string
+    description: Monitor foreign exchange rates and currency trading. Track FX exposure and hedging strategies.
+    default: "Live Feed"
+  usdValue:
+    type: string
+    description: Monitor foreign exchange rates and currency trading. Track FX exposure and hedging strategies.
+    default: "1.0000"
+  eurBaseValue:
+    type: number
+    description: Monitor foreign exchange rates and currency trading. Track FX exposure and hedging strategies.
+    default: 0.9200
+---
+
+# Finance Forex Card
+The Finance Forex Card displays real-time foreign exchange rates and currency trends, helping traders and businesses manage currency exposure.
+
+## Preview
+<VectorMotionBlock group="finance" bid="ForexCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-forex-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-forex-card.tsx" title="Finance Forex Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    statusLabel: {
+      type: 'string' 
+    },
+    usdValue: {
+      type: 'string' 
+    },
+    eurBaseValue: {
+      type: 'number' 
+    }
+  }}
+/>

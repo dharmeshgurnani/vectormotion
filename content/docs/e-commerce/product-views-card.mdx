@@ -1,0 +1,65 @@
+﻿---
+title: Product Views Card - Page Analytics
+description: Monitor product page views and visitor engagement. Track product interest and browsing behavior.
+---
+
+# Product Views Card
+The Product Views Card Track product page views and engagement.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="ProductViewsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/product-views-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/product-views-card.tsx" title="Product Views Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    products: {
+      description: 'Array of product data.',
+      type: 'Product[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "views": {
+                  "type": "number",
+                  "optional": false
+            },
+            "addToCart": {
+                  "type": "number",
+                  "optional": false
+            },
+            "rate": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

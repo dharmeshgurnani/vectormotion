@@ -1,0 +1,60 @@
+﻿---
+title: Social Work Card - Social Services
+description: Monitor social work services and patient support. Track care coordination and social determinants.
+---
+
+# Social Work Card
+The Social Work Card Track social work consultations and patient support services.
+
+## Preview
+<VectorMotionBlock group="medical" bid="SocialWorkCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/social-work-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/social-work-card.tsx" title="Social Work Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    activeCases: {
+      description: 'The count of active cases.',
+      type: 'number' 
+    },
+    newCases: {
+      description: 'The count of new cases.',
+      type: 'number' 
+    },
+    pendingPlacement: {
+      description: 'The count of pending placements.',
+      type: 'number' 
+    },
+    dueAssessments: {
+      description: 'The count of due assessments.',
+      type: 'number' 
+    }
+  }}
+/>

@@ -1,0 +1,70 @@
+﻿---
+title: Emergency Department Card - ED Operations
+description: Monitor emergency department operations and patient flow. Track wait times and triage metrics.
+---
+
+# Emergency Department Card
+The Emergency Department Card Track emergency department patient volume, wait times, and triage status.
+
+## Preview
+<VectorMotionBlock group="medical" bid="EmergencyDeptCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/emergency-dept-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/emergency-dept-card.tsx" title="Emergency Department Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    currentWaitTime: {
+      type: 'string' 
+    },
+    waitStatusLabel: {
+      type: 'string' 
+    },
+    waitingCount: {
+      type: 'number' 
+    },
+    triageCount: {
+      type: 'number' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'WaitTimeData[]' ,
+      schema: {
+            "time": {
+                  "type": "string",
+                  "optional": false
+            },
+            "mins": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

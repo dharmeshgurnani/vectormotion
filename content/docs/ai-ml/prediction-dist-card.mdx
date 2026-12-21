@@ -1,0 +1,70 @@
+---
+title: Prediction Distribution Card - Model Output Analysis
+description: Visualize prediction distributions and output ranges from ML models. Analyze prediction confidence scores and classification probabilities.
+---
+
+# Prediction Distribution Card
+The Prediction Distribution Card displays the distribution of model predictions, helping teams identify prediction patterns and potential biases.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="PredictionDistCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/prediction-dist-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/prediction-dist-card.tsx" title="Prediction Distribution Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    skewLabel: {
+      type: 'string' 
+    },
+    sampleCount: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'DistributionData[]' ,
+      schema: {
+            "range": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    },
+    meanValue: {
+      type: 'string' 
+    },
+    medianValue: {
+      type: 'string' 
+    },
+    lowConfValue: {
+      type: 'string' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying prediction distribution data with animated visualizations and dark mode support.

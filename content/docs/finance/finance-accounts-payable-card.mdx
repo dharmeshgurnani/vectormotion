@@ -1,0 +1,69 @@
+---
+title: Accounts Payable Card - Vendor Payments
+description: Track outstanding vendor payments and payables aging. Monitor invoice processing and payment schedules.
+---
+
+# Finance Accounts Payable Card
+The Finance Accounts Payable Card helps businesses monitor outstanding payments to vendors, displaying total payables and upcoming payment obligations.
+
+## Preview
+<VectorMotionBlock group="finance" bid="AccountsPayableCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-accounts-payable-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-accounts-payable-card.tsx" title="Finance Accounts Payable Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    totalAmount: {
+      type: 'string' 
+    },
+    statusText: {
+      type: 'string' 
+    },
+    items: {
+      type: 'Item[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "amount": {
+                  "type": "string",
+                  "optional": false
+            },
+            "due": {
+                  "type": "string",
+                  "optional": false
+            },
+            "status": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

@@ -1,0 +1,65 @@
+﻿---
+title: Packaging Costs Card - Expense Tracking
+description: Track packaging expenses and cost per order. Monitor shipping material costs and optimize packaging efficiency.
+---
+
+# Packaging Costs Card
+The Packaging Costs Card Track packaging expenses and cost optimization.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="PackagingCostsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/packaging-costs-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/packaging-costs-card.tsx" title="Packaging Costs Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    materials: {
+      description: 'Array of packaging material data.',
+      type: 'Material[]' ,
+      schema: {
+            "type": {
+                  "type": "string",
+                  "optional": false
+            },
+            "cost": {
+                  "type": "number",
+                  "optional": false
+            },
+            "percentage": {
+                  "type": "number",
+                  "optional": false
+            },
+            "perUnit": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

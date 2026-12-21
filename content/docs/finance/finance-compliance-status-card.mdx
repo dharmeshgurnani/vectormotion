@@ -1,0 +1,95 @@
+---
+title: Compliance Status Card - Regulatory Compliance
+description: Monitor compliance status and regulatory requirements. Track compliance violations and remediation.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Compliance"
+  score:
+    type: string
+    description: 'The compliance score.'
+    default: "95%"
+  statusLabel:
+    type: string
+    description: 'The status label, like "Passing".'
+    default: "Passing"
+  checks:
+    type: string[]
+    description: 'An array of compliance checks.'
+  data:
+    type: ComplianceData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance Compliance Status Card
+The Finance Compliance Status Card tracks compliance with financial regulations and reporting requirements, ensuring businesses meet their regulatory obligations.
+
+## Preview
+<VectorMotionBlock group="finance" bid="ComplianceStatusCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-compliance-status-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-compliance-status-card.tsx" title="Finance Compliance Status Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    score: {
+      type: 'string' 
+    },
+    statusLabel: {
+      type: 'string' 
+    },
+    checks: {
+      type: 'string[]' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ComplianceData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

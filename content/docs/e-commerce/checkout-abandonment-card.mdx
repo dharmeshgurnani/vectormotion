@@ -1,0 +1,47 @@
+﻿---
+title: Checkout Abandonment Card - Sales Funnel
+description: Monitor checkout drop-off rates and abandon reasons. Track conversion funnel performance and optimize payment process.
+---
+
+# Checkout Abandonment Card
+The Checkout Abandonment Card Monitor checkout drop-off and abandonment rates.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="CheckoutAbandonmentCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/checkout-abandonment-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/checkout-abandonment-card.tsx" title="Checkout Abandonment Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    rate: {
+      description: 'The rate or percentage value.',
+      type: 'string' 
+    },
+    change: {
+      type: 'number' 
+    }
+  }}
+/>

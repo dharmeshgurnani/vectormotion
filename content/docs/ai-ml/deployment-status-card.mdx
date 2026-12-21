@@ -1,0 +1,75 @@
+---
+title: Deployment Status Card - ML Model Deployment
+description: Monitor ML model deployment status across environments. Track deployment history, rollback status, and model serving health in production.
+---
+
+# Deployment Status Card
+The Deployment Status Card displays the current deployment status of machine learning models across different environments (dev, staging, production).
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="DeploymentStatusCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/deployment-status-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/deployment-status-card.tsx" title="Deployment Status Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    healthStatus: {
+      type: 'string' 
+    },
+    deploymentStatus: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'DeploymentData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            },
+            "version": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    },
+    errorRate: {
+      type: 'string' 
+    },
+    rollbackStatus: {
+      type: 'string' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying deployment status with animated visualizations and dark mode support.

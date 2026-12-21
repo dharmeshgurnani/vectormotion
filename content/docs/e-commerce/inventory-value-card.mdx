@@ -1,0 +1,64 @@
+﻿---
+title: Inventory Value Card - Stock Valuation
+description: Track total inventory value and valuation changes. Monitor stock investment and inventory asset management.
+---
+
+# Inventory Value Card
+The Inventory Value Card Track total inventory valuation and stock worth.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="InventoryValueCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/inventory-value-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/inventory-value-card.tsx" title="Inventory Value Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    valueChange: {
+      description: 'The change in value amount.',
+      type: 'number' 
+    },
+    breakdown: {
+      type: 'BreakdownItem[]' ,
+      schema: {
+            "category": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "percentage": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

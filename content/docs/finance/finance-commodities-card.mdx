@@ -1,0 +1,86 @@
+---
+title: Commodities Card - Commodity Trading
+description: Monitor commodity prices and trading positions. Track hedging strategies and market exposure.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Commodities"
+  subtitle:
+    type: string
+    description: 'The subtitle displayed in the block header.'
+    default: "Live Markets"
+  items:
+    type: CommodityItem[]
+    description: 'An array of commodity items to display.'
+---
+
+# Finance Commodities Card
+The Finance Commodities Card displays current commodity prices and market trends, helping traders and investors monitor commodity markets.
+
+## Preview
+<VectorMotionBlock group="finance" bid="CommoditiesCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-commodities-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-commodities-card.tsx" title="Finance Commodities Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    items: {
+      type: 'CommodityItem[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "price": {
+                  "type": "string",
+                  "optional": false
+            },
+            "change": {
+                  "type": "string",
+                  "optional": false
+            },
+            "data": {
+                  "type": "number[]",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

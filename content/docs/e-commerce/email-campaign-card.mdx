@@ -1,0 +1,81 @@
+﻿---
+title: Email Campaign Card - Marketing Analytics
+description: Track email campaign performance, open rates, and click-through rates. Monitor marketing automation and campaign effectiveness.
+---
+
+# Email Campaign Card
+The Email Campaign Card Track email marketing performance and engagement.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="EmailCampaignCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/email-campaign-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/email-campaign-card.tsx" title="Email Campaign Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    openRate: {
+      description: 'The email open rate percentage.',
+      type: 'string' 
+    },
+    clickRate: {
+      description: 'The click-through rate percentage.',
+      type: 'string' 
+    },
+    totalSent: {
+      description: 'The total emails sent.',
+      type: 'string' 
+    },
+    campaigns: {
+      description: 'Array of campaign data.',
+      type: 'Campaign[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "sent": {
+                  "type": "number",
+                  "optional": false
+            },
+            "opened": {
+                  "type": "number",
+                  "optional": false
+            },
+            "clicked": {
+                  "type": "number",
+                  "optional": false
+            },
+            "rate": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

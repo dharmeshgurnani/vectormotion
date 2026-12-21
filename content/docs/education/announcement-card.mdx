@@ -1,0 +1,65 @@
+---
+title: Announcement Card - Communications Dashboard
+description: Display school announcements and notices efficiently. Manage communications with students, parents, and staff.
+---
+
+# Announcement Card
+The Announcement Card displays important school board announcements and notices with timestamps and visual indicators.
+
+## Preview
+<VectorMotionBlock group="education" bid="AnnouncementCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/announcement-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/announcement-card.tsx" title="Announcement Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component provides a visually appealing way to display school announcements, keeping students, parents, and staff informed of important updates.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    announcementTitle: {
+      description: 'The title of the announcement.',
+      type: 'string' 
+    },
+    announcementContent: {
+      description: 'The content or body of the announcement.',
+      type: 'string' 
+    },
+    timeAgo: {
+      description: 'The relative time since the announcement was posted.',
+      type: 'string' 
+    },
+    commentCount: {
+      description: 'The number of comments on the announcement.',
+      type: 'string' 
+    },
+    hasUnread: {
+      description: 'Whether the announcement has unread comments.',
+      type: 'boolean' 
+    }
+  }}
+/>

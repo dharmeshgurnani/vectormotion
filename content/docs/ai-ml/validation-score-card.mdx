@@ -1,0 +1,75 @@
+---
+title: Validation Score Card - Model Evaluation
+description: Monitor validation scores and model evaluation metrics. Track model quality and performance on held-out test datasets.
+---
+
+# Validation Score Card
+The Validation Score Card displays model validation scores across different metrics, helping teams assess model performance on held-out data.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="ValidationScoreCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/validation-score-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/validation-score-card.tsx" title="Validation Score Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    statusLabel: {
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ValidationData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    },
+    accuracyValue: {
+      type: 'string' 
+    },
+    precisionValue: {
+      type: 'string' 
+    },
+    recallValue: {
+      type: 'string' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying validation scores with animated visualizations and dark mode support.

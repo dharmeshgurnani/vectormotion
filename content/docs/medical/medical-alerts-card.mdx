@@ -1,0 +1,70 @@
+﻿---
+title: Medical Alerts Card - Clinical Alerts
+description: Monitor medical alerts and clinical notifications. Track critical alerts and response times.
+---
+
+# Medical Alerts Card
+The Medical Alerts Card Display critical medical alerts and patient safety notifications.
+
+## Preview
+<VectorMotionBlock group="medical" bid="MedicalAlertsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/medical-alerts-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/medical-alerts-card.tsx" title="Medical Alerts Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    alerts: {
+      description: 'Array of alert items.',
+      type: 'AlertItem[]' ,
+      schema: {
+            "type": {
+                  "type": "'critical' | 'warning' | 'info'",
+                  "optional": false
+            },
+            "title": {
+                  "type": "string",
+                  "optional": false
+            },
+            "message": {
+                  "type": "string",
+                  "optional": false
+            },
+            "time": {
+                  "type": "string",
+                  "optional": true
+            },
+            "location": {
+                  "type": "string",
+                  "optional": true
+            }
+      }
+    }
+  }}
+/>

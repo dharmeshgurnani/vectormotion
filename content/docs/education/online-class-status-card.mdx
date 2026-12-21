@@ -1,0 +1,62 @@
+---
+title: Online Class Status Card - Distance Learning
+description: Monitor online class attendance and participation. Track virtual learning engagement and course delivery.
+---
+
+# Online Class Status Card
+The Online Class Status Card displays information about currently active online classes with join functionality.
+
+## Preview
+<VectorMotionBlock group="education" bid="OnlineClassStatusCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/online-class-status-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/online-class-status-card.tsx" title="Online Class Status Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps students and teachers monitor live virtual classes and provides quick access to join active sessions.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    statusLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ClassStatusData[]' ,
+      schema: {
+            "time": {
+                  "type": "string",
+                  "optional": false
+            },
+            "quality": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

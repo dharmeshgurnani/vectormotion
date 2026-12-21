@@ -1,0 +1,79 @@
+---
+title: Parent Meeting Card - Conference Management
+description: Schedule and track parent-teacher conferences. Monitor parent meeting attendance and discussion outcomes.
+---
+
+# Parent Meeting Card
+The Parent Meeting Card displays upcoming parent-teacher conferences with dates, times, and location information.
+
+## Preview
+<VectorMotionBlock group="education" bid="ParentMeetingCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/parent-meeting-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/parent-meeting-card.tsx" title="Parent Meeting Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps teachers and administrators schedule and track parent-teacher conferences, ensuring effective communication.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    totalMeetings: {
+      description: 'The total number of meetings.',
+      type: 'number' 
+    },
+    nextMeetingTitle: {
+      description: 'The title of the next meeting.',
+      type: 'string' 
+    },
+    nextMeetingTime: {
+      description: 'The time of the next meeting.',
+      type: 'string' 
+    },
+    pendingRequests: {
+      description: 'The number of pending requests.',
+      type: 'number' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'MeetingData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

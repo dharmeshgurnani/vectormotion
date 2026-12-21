@@ -1,0 +1,66 @@
+﻿---
+title: Telemedicine Queue Card - Virtual Care
+description: Monitor telemedicine queue and virtual appointment status. Track telehealth wait times and utilization.
+---
+
+# Telemedicine Queue Card
+The Telemedicine Queue Card Track telemedicine appointment queue and virtual visit status.
+
+## Preview
+<VectorMotionBlock group="medical" bid="TelemedicineQueueCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/telemedicine-queue-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/telemedicine-queue-card.tsx" title="Telemedicine Queue Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    activeSession: {
+      description: 'The active session information.',
+      type: 'ActiveSession' 
+    },
+    queue: {
+      description: 'Array of queue items.',
+      type: 'QueueItem[]' ,
+      schema: {
+            "id": {
+                  "type": "string",
+                  "optional": false
+            },
+            "label": {
+                  "type": "string",
+                  "optional": false
+            },
+            "waitTime": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

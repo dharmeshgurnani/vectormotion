@@ -1,0 +1,96 @@
+---
+title: ESOP Vesting Card - Employee Equity
+description: Monitor employee stock ownership plan vesting schedules. Track equity compensation and vesting milestones.
+params:
+  isInteractive:
+    type: boolean
+    description: Monitor employee stock ownership plan vesting schedules. Track equity compensation and vesting milestones.
+    default: true
+  className:
+    type: string
+    description: Monitor employee stock ownership plan vesting schedules. Track equity compensation and vesting milestones.
+  label:
+    type: string
+    description: Monitor employee stock ownership plan vesting schedules. Track equity compensation and vesting milestones.
+    default: "My Equity"
+  totalOptions:
+    type: string
+    description: Monitor employee stock ownership plan vesting schedules. Track equity compensation and vesting milestones.
+    default: "15,000"
+  optionsLabel:
+    type: string
+    description: Monitor employee stock ownership plan vesting schedules. Track equity compensation and vesting milestones.
+    default: "Options"
+  vestedValue:
+    type: string
+    description: Monitor employee stock ownership plan vesting schedules. Track equity compensation and vesting milestones.
+    default: "~$45k"
+  data:
+    type: VestingData[]
+    description: Monitor employee stock ownership plan vesting schedules. Track equity compensation and vesting milestones.
+---
+
+# Finance ESOP Vesting Card
+The Finance ESOP Vesting Card displays employee stock option plan vesting schedules, helping employees and HR teams track equity compensation.
+
+## Preview
+<VectorMotionBlock group="finance" bid="ESOPVestingCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-esop-vesting-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-esop-vesting-card.tsx" title="Finance ESOP Vesting Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    totalOptions: {
+      type: 'string' 
+    },
+    optionsLabel: {
+      type: 'string' 
+    },
+    vestedValue: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'VestingData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "vested": {
+                  "type": "number",
+                  "optional": false
+            },
+            "unvested": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

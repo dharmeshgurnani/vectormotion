@@ -1,0 +1,69 @@
+---
+title: Experiment Tracker Card - ML Experiment Management
+description: Track machine learning experiments with metrics, parameters, and results. Compare experiment runs and manage ML model development lifecycle.
+---
+
+# Experiment Tracker Card
+The Experiment Tracker Card displays machine learning experiment runs, parameters, and results, helping teams compare different model configurations.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="ExperimentTrackerCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/experiment-tracker-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/experiment-tracker-card.tsx" title="Experiment Tracker Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    activeExperiments: {
+      type: 'number' 
+    },
+    annotation: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ExperimentData[]' ,
+      schema: {
+            "id": {
+                  "type": "number",
+                  "optional": false
+            },
+            "lift": {
+                  "type": "number",
+                  "optional": false
+            },
+            "confidence": {
+                  "type": "number",
+                  "optional": false
+            },
+            "name": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying experiment tracking data with animated visualizations and dark mode support.

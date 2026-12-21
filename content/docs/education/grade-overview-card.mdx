@@ -1,0 +1,63 @@
+---
+title: Grade Overview Card - Academic Records
+description: Monitor student grades and academic performance overview. Track GPA and class standings across grades.
+---
+
+# Grade Overview Card
+The Grade Overview Card displays recent grade performance with animated bar charts showing grade trends and GPA status.
+
+## Preview
+<VectorMotionBlock group="education" bid="GradeOverviewCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/grade-overview-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/grade-overview-card.tsx" title="Grade Overview Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component provides a visual overview of recent academic performance, helping students track their grade trends and GPA.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'GradeData[]' ,
+      schema: {
+            "term": {
+                  "type": "string",
+                  "optional": false
+            },
+            "gpa": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    },
+    chartColor: {
+      description: 'The color of the chart or visualization.',
+      type: 'string' 
+    }
+  }}
+/>

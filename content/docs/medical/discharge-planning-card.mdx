@@ -1,0 +1,77 @@
+﻿---
+title: Discharge Planning Card - Care Coordination
+description: Monitor discharge planning and patient transitions. Track follow-up care arrangements and patient handoffs.
+---
+
+# Discharge Planning Card
+The Discharge Planning Card Monitor patient discharge planning status and readiness.
+
+## Preview
+<VectorMotionBlock group="medical" bid="DischargePlanningCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/discharge-planning-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/discharge-planning-card.tsx" title="Discharge Planning Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    pendingCount: {
+      type: 'number' 
+    },
+    readyCount: {
+      description: 'The count of ready items.',
+      type: 'number' 
+    },
+    nextPatient: {
+      type: '{' 
+    },
+    room: {
+      type: 'string' 
+    },
+    name: {
+      type: 'string' 
+    },
+    status: {
+      description: 'The status indicator for the component.',
+      type: 'string' 
+    },
+    steps: {
+      type: 'PlanningStep[]' ,
+      schema: {
+            "label": {
+                  "type": "string",
+                  "optional": false
+            },
+            "status": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

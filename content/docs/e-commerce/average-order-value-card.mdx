@@ -1,0 +1,50 @@
+﻿---
+title: Average Order Value Card - Revenue Metrics
+description: Monitor average order value trends and weekly comparisons. Track revenue per order and optimize pricing strategies.
+---
+
+# Average Order Value Card
+The Average Order Value Card Monitor average order value trends and weekly comparisons.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="AverageOrderValueCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/average-order-value-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/average-order-value-card.tsx" title="Average Order Value Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    value: {
+      description: 'The primary value or metric displayed.',
+      type: 'string' 
+    },
+    trend: {
+      type: 'Trend' 
+    }
+  }}
+/>

@@ -1,0 +1,76 @@
+---
+title: Savings Goal Card - Personal Finance
+description: Monitor savings goals and progress tracking. Track savings targets and achievement metrics.
+---
+
+# Finance Savings Goal Card
+The Finance Savings Goal Card helps users track progress toward savings goals, visualizing current savings against targets.
+
+## Preview
+<VectorMotionBlock group="finance" bid="SavingsGoalCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-savings-goal-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-savings-goal-card.tsx" title="Finance Savings Goal Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    currentAmount: {
+      type: 'string' 
+    },
+    targetAmount: {
+      type: 'string' 
+    },
+    progressLabel: {
+      type: 'string' 
+    },
+    progressPercentage: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'SavingsData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying savings goal progress with animated visualizations and dark mode support.

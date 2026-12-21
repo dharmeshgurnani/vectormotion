@@ -1,0 +1,52 @@
+﻿---
+title: Medication Error Card - Medication Safety
+description: Track medication errors and near-miss incidents. Monitor patient safety and medication compliance.
+---
+
+# Medication Error Card
+The Medication Error Card Track medication error incidents and prevention measures.
+
+## Preview
+<VectorMotionBlock group="medical" bid="MedicationErrorCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/medication-error-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/medication-error-card.tsx" title="Medication Error Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    daysSinceLastEvent: {
+      description: 'The number of days since last event.',
+      type: 'number' 
+    },
+    previousRecord: {
+      description: 'The previous record information.',
+      type: 'number' 
+    }
+  }}
+/>

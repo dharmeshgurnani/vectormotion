@@ -1,0 +1,69 @@
+﻿---
+title: Discount Impact Card - Promotional Analysis
+description: Monitor discount effectiveness and promotional impact on sales. Track coupon usage and price optimization results.
+---
+
+# Discount Impact Card
+The Discount Impact Card Analyze discount effectiveness and margin impact.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="DiscountImpactCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/discount-impact-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/discount-impact-card.tsx" title="Discount Impact Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    totalDiscountRevenue: {
+      description: 'The total revenue from discounts.',
+      type: 'string' 
+    },
+    discounts: {
+      description: 'Array of discount data.',
+      type: 'Discount[]' ,
+      schema: {
+            "type": {
+                  "type": "string",
+                  "optional": false
+            },
+            "orders": {
+                  "type": "number",
+                  "optional": false
+            },
+            "revenue": {
+                  "type": "number",
+                  "optional": false
+            },
+            "margin": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

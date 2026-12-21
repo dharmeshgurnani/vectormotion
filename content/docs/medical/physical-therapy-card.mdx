@@ -1,0 +1,56 @@
+﻿---
+title: Physical Therapy Card - Rehabilitation
+description: Monitor physical therapy sessions and patient progress. Track rehabilitation outcomes and therapy compliance.
+---
+
+# Physical Therapy Card
+The Physical Therapy Card Monitor physical therapy sessions, progress, and patient outcomes.
+
+## Preview
+<VectorMotionBlock group="medical" bid="PhysicalTherapyCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/physical-therapy-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/physical-therapy-card.tsx" title="Physical Therapy Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    scheduledCount: {
+      description: 'The count of scheduled items.',
+      type: 'number' 
+    },
+    dailyGoalPercentage: {
+      description: 'The daily goal percentage.',
+      type: 'number' 
+    },
+    patientBreakdown: {
+      description: 'Array of patient breakdown data.',
+      type: 'string' 
+    }
+  }}
+/>

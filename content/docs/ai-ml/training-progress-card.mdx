@@ -1,0 +1,78 @@
+---
+title: Training Progress Card - ML Model Training
+description: Track machine learning model training progress, epochs, and convergence. Monitor training loss and validation metrics in real-time.
+---
+
+# Training Progress Card
+The Training Progress Card displays real-time training progress including epochs, loss, and estimated time remaining.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="TrainingProgressCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/training-progress-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/training-progress-card.tsx" title="Training Progress Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    status: {
+      description: 'The status indicator for the component.',
+      type: 'string' 
+    },
+    epochLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ProgressData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    },
+    progressValue: {
+      type: 'string' 
+    },
+    lossValue: {
+      type: 'string' 
+    },
+    elapsedTime: {
+      type: 'string' 
+    },
+    remainingTime: {
+      type: 'string' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying training progress with animated visualizations and dark mode support.

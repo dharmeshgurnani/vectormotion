@@ -1,0 +1,89 @@
+---
+title: Financial News Card - Market Intelligence
+description: Monitor financial news and market updates. Track relevant industry and market developments.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Market News"
+  topStoriesLabel:
+    type: string
+    description: 'The label for the top stories.'
+    default: "Top Stories"
+  sentimentLabel:
+    type: string
+    description: 'The label for the sentiment.'
+    default: "Bullish Sentiment"
+  data:
+    type: NewsItem[]
+    description: 'An array of news items.'
+---
+
+# Finance News Feed Card
+The Finance News Feed Card displays relevant financial news and market updates, helping users stay informed about market-moving events.
+
+## Preview
+<VectorMotionBlock group="finance" bid="NewsFeedCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-news-feed-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-news-feed-card.tsx" title="Finance News Feed Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    topStoriesLabel: {
+      type: 'string' 
+    },
+    sentimentLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'NewsItem[]' ,
+      schema: {
+            "title": {
+                  "type": "string",
+                  "optional": false
+            },
+            "time": {
+                  "type": "string",
+                  "optional": false
+            },
+            "sentiment": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

@@ -1,0 +1,76 @@
+---
+title: Revenue Streams Card - Revenue Sources
+description: Monitor revenue streams and source distribution. Track revenue diversification and growth sources.
+---
+
+# Finance Revenue Streams Card
+The Finance Revenue Streams Card breaks down revenue by different sources, helping businesses understand their revenue composition and diversification.
+
+## Preview
+<VectorMotionBlock group="finance" bid="RevenueStreamsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-revenue-streams-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-revenue-streams-card.tsx" title="Finance Revenue Streams Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    totalRevenue: {
+      type: 'string' 
+    },
+    revenueGrowth: {
+      type: 'string' 
+    },
+    recurringLabel: {
+      type: 'string' 
+    },
+    oneTimeLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'RevenueData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying revenue streams data with animated visualizations and dark mode support.

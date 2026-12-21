@@ -1,0 +1,117 @@
+---
+title: Inventory Turnover Card - Asset Efficiency
+description: Monitor inventory turnover ratios and asset utilization. Track inventory efficiency metrics.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Inventory"
+  turnoverRate:
+    type: string
+    description: 'The inventory turnover rate.'
+    default: "6.2x"
+  periodLabel:
+    type: string
+    description: 'The label for the period.'
+    default: "Annual"
+  velocityLabel:
+    type: string
+    description: 'The label for the velocity.'
+    default: "Velocity"
+  velocityStatus:
+    type: string
+    description: 'The status of the velocity.'
+    default: "Good"
+  daysSales:
+    type: string
+    description: 'The days of sales in inventory.'
+    default: "58 Days"
+  stockoutRisk:
+    type: string
+    description: 'The risk of stockout.'
+    default: "Low"
+  data:
+    type: InventoryData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance Inventory Turnover Card
+The Finance Inventory Turnover Card monitors how quickly inventory is sold and replaced, helping businesses optimize inventory management.
+
+## Preview
+<VectorMotionBlock group="finance" bid="InventoryTurnoverCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-inventory-turnover-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-inventory-turnover-card.tsx" title="Finance Inventory Turnover Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    turnoverRate: {
+      type: 'string' 
+    },
+    periodLabel: {
+      type: 'string' 
+    },
+    velocityLabel: {
+      type: 'string' 
+    },
+    velocityStatus: {
+      type: 'string' 
+    },
+    daysSales: {
+      type: 'string' 
+    },
+    stockoutRisk: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'InventoryData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

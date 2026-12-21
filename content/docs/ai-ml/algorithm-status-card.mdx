@@ -1,0 +1,72 @@
+---
+title: Algorithm Status Card - ML Algorithm Tracking
+description: Track machine learning algorithm selection, training status, and performance metrics. Monitor algorithm versions and deployment across your ML pipeline.
+---
+
+# Algorithm Status Card
+The Algorithm Status Card displays the currently selected machine learning algorithm, candidate algorithms, and version information for model selection tracking.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="AlgorithmStatusCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/algorithm-status-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/algorithm-status-card.tsx" title="Algorithm Status Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    algorithms: {
+      type: 'AlgorithmItem[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "score": {
+                  "type": "string",
+                  "optional": false
+            },
+            "isActive": {
+                  "type": "boolean",
+                  "optional": false
+            },
+            "id": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card showing:
+- Active algorithm (XGBoost Classifier)
+- Candidate algorithms (Random Forest)
+- Version information and performance indicators
+- Status badges for active vs candidate models
+
+The component uses Framer Motion for smooth animations and follows a consistent design system with dark mode support.

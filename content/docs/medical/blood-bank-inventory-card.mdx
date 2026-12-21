@@ -1,0 +1,65 @@
+﻿---
+title: Blood Bank Inventory Card - Blood Supply
+description: Monitor blood bank inventory levels and blood product supply. Track blood type availability and transfusion readiness.
+---
+
+# Blood Bank Inventory Card
+The Blood Bank Inventory Card Track blood bank inventory levels by blood type.
+
+## Preview
+<VectorMotionBlock group="medical" bid="BloodBankInventoryCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/blood-bank-inventory-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/blood-bank-inventory-card.tsx" title="Blood Bank Inventory Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    items: {
+      type: 'InventoryItem[]' ,
+      schema: {
+            "type": {
+                  "type": "string",
+                  "optional": false
+            },
+            "units": {
+                  "type": "number",
+                  "optional": false
+            },
+            "max": {
+                  "type": "number",
+                  "optional": false
+            },
+            "status": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

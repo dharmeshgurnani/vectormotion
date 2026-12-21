@@ -1,0 +1,65 @@
+---
+title: Error Log Card - ML System Error Monitoring
+description: Track and visualize system errors and exceptions in ML pipelines. Monitor error trends, severity levels, and troubleshoot issues efficiently.
+---
+
+# Error Log Card
+The Error Log Card displays recent errors and exceptions from machine learning systems, helping teams quickly identify and debug issues.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="ErrorLogCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/error-log-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/error-log-card.tsx" title="Error Log Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    totalExceptions: {
+      type: 'number' 
+    },
+    timeRange: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ErrorData[]' ,
+      schema: {
+            "type": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying error logs with animated visualizations and dark mode support.

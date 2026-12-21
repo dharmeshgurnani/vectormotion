@@ -1,0 +1,64 @@
+---
+title: Active Model Card - ML Model Monitoring Dashboard
+description: Monitor deployed ML models in real-time with performance metrics, version tracking, and deployment status. Interactive dashboard component for machine learning operations.
+---
+
+# Active Model Card
+The Active Model Card displays information about the currently deployed machine learning model, including version, performance metrics, and deployment status.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="ActiveModelCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/active-model-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/active-model-card.tsx" title="Active Model Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    label: {
+      description: 'The label for the component.',
+      type: 'string' 
+    },
+    value: {
+      description: 'The primary value or metric displayed.',
+      type: 'string' 
+    },
+    unit: {
+      description: 'The unit of measurement.',
+      type: 'string' 
+    },
+    trend: {
+      type: 'string' 
+    },
+    trendLabel: {
+      description: 'Label for trend information.',
+      type: 'string' 
+    },
+    trendColor: {
+      description: 'The color indicating the trend direction.',
+      type: 'string' 
+    },
+    icon: {
+      description: 'Icon element to display.',
+      type: 'React.ComponentType<any>' 
+    },
+    progress: {
+      description: 'The progress percentage value.',
+      type: 'number' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying active model information with animated visualizations and dark mode support.

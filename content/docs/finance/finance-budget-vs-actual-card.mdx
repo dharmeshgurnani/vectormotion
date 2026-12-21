@@ -1,0 +1,66 @@
+---
+title: Budget vs Actual Card - Financial Planning
+description: Compare budget forecasts with actual spending. Monitor budget variance and spending efficiency.
+---
+
+# Finance Budget vs Actual Card
+The Finance Budget vs Actual Card helps teams track spending against budgets, identifying variances and enabling better financial control.
+
+## Preview
+<VectorMotionBlock group="finance" bid="BudgetVsActualCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-budget-vs-actual-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-budget-vs-actual-card.tsx" title="Finance Budget vs Actual Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    dateLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'DataItem[]' ,
+      schema: {
+            "category": {
+                  "type": "string",
+                  "optional": false
+            },
+            "budget": {
+                  "type": "number",
+                  "optional": false
+            },
+            "actual": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

@@ -1,0 +1,96 @@
+---
+title: Income Analytics Card - Revenue Analysis
+description: Analyze income streams and revenue sources. Monitor income distribution and growth trends.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Income Analytics"
+  totalIncome:
+    type: string
+    description: 'The total income.'
+    default: "$5.8k"
+  change:
+    type: string
+    description: 'The change in income.'
+    default: "+15%"
+  goalAchievement:
+    type: string
+    description: 'The goal achievement percentage.'
+    default: "92%"
+  data:
+    type: IncomeData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance Income Analytics Card
+The Finance Income Analytics Card breaks down income by source and tracks trends over time, helping businesses understand revenue composition.
+
+## Preview
+<VectorMotionBlock group="finance" bid="IncomeAnalyticsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-income-analytics-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-income-analytics-card.tsx" title="Finance Income Analytics Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    totalIncome: {
+      type: 'string' 
+    },
+    change: {
+      type: 'string' 
+    },
+    goalAchievement: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'IncomeData[]' ,
+      schema: {
+            "month": {
+                  "type": "string",
+                  "optional": false
+            },
+            "income": {
+                  "type": "number",
+                  "optional": false
+            },
+            "target": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

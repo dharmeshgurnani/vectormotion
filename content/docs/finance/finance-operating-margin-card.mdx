@@ -1,0 +1,92 @@
+---
+title: Operating Margin Card - Operational Efficiency
+description: Monitor operating margin and operational profitability. Track operating efficiency and cost control.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Operating Margin"
+  marginValue:
+    type: string
+    description: 'The margin value.'
+    default: "25.0%"
+  marginChange:
+    type: string
+    description: 'The change in margin.'
+    default: "+3%"
+  targetLabel:
+    type: string
+    description: 'The label for the target.'
+    default: "Target 22%"
+  data:
+    type: MarginData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance Operating Margin Card
+The Finance Operating Margin Card displays operating margin percentages, measuring operational efficiency and profitability.
+
+## Preview
+<VectorMotionBlock group="finance" bid="OperatingMarginCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-operating-margin-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-operating-margin-card.tsx" title="Finance Operating Margin Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    marginValue: {
+      type: 'string' 
+    },
+    marginChange: {
+      type: 'string' 
+    },
+    targetLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'MarginData[]' ,
+      schema: {
+            "month": {
+                  "type": "string",
+                  "optional": false
+            },
+            "margin": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

@@ -1,0 +1,65 @@
+﻿---
+title: Product Categories Card - Category Performance
+description: Monitor product category performance and sales distribution. Track top-performing categories and trends.
+---
+
+# Product Categories Card
+The Product Categories Card Monitor category performance and sales distribution.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="ProductCategoriesCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/product-categories-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/product-categories-card.tsx" title="Product Categories Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    categories: {
+      description: 'Array of category data.',
+      type: 'Category[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "revenue": {
+                  "type": "number",
+                  "optional": false
+            },
+            "growth": {
+                  "type": "number",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

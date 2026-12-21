@@ -1,0 +1,69 @@
+---
+title: Data Drift Card - ML Data Quality Monitoring
+description: Monitor data drift and distribution changes in your ML datasets. Detect anomalies and ensure model stability with real-time quality checks.
+---
+
+# Data Drift Card
+The Data Drift Card tracks statistical drift in input data distributions, helping teams detect when model retraining may be needed due to changing data patterns.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="DataDriftCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/data-drift-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/data-drift-card.tsx" title="Data Drift Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    featureName: {
+      type: 'string' 
+    },
+    status: {
+      description: 'The status indicator for the component.',
+      type: 'string' 
+    },
+    isDetected: {
+      type: 'boolean' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'DriftData[]' ,
+      schema: {
+            "x": {
+                  "type": "number",
+                  "optional": false
+            },
+            "baseline": {
+                  "type": "number",
+                  "optional": false
+            },
+            "current": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying data drift metrics with animated visualizations and dark mode support.

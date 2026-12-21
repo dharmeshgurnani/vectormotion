@@ -1,0 +1,71 @@
+---
+title: Stock Watchlist Card - Stock Tracking
+description: Monitor stock watchlist and price tracking. Track stock performance and investment targets.
+---
+
+# Finance Stock Watchlist Card
+The Finance Stock Watchlist Card displays a customizable list of stocks to monitor, showing current prices and performance metrics.
+
+## Preview
+<VectorMotionBlock group="finance" bid="StockWatchlistCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-stock-watchlist-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-stock-watchlist-card.tsx" title="Finance Stock Watchlist Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    watchlist: {
+      type: 'StockData[]' ,
+      schema: {
+            "symbol": {
+                  "type": "string",
+                  "optional": false
+            },
+            "price": {
+                  "type": "string",
+                  "optional": false
+            },
+            "change": {
+                  "type": "string",
+                  "optional": false
+            },
+            "data": {
+                  "type": "number[]",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying stock watchlist data with animated visualizations and dark mode support.

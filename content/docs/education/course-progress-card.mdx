@@ -1,0 +1,71 @@
+---
+title: Course Progress Card - Learning Analytics
+description: Monitor student course progress and completion rates. Track course advancement and milestone achievements.
+---
+
+# Course Progress Card
+The Course Progress Card displays progress for multiple courses with visual progress bars showing completion percentages.
+
+## Preview
+<VectorMotionBlock group="education" bid="CourseProgressCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/course-progress-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/course-progress-card.tsx" title="Course Progress Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps students and educators track progress across multiple courses, providing a clear overview of completion status.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    averageProgress: {
+      description: 'The average progress percentage.',
+      type: 'string' 
+    },
+    averageLabel: {
+      description: 'Label describing the average value.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'CourseProgressData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "progress": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

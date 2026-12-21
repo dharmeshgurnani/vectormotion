@@ -1,0 +1,73 @@
+---
+title: Inference Feed Card - Real-time Predictions
+description: Monitor real-time inference requests and predictions. Track model serving performance and inference request patterns in production.
+---
+
+# Inference Feed Card
+The Inference Feed Card displays a live feed of inference requests and predictions, helping teams monitor model usage in real-time.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="InferenceFeedCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/inference-feed-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/inference-feed-card.tsx" title="Inference Feed Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    status: {
+      description: 'The status indicator for the component.',
+      type: 'string' 
+    },
+    isConnected: {
+      type: 'boolean' 
+    },
+    logs: {
+      type: 'LogEntry[]' ,
+      schema: {
+            "id": {
+                  "type": "number",
+                  "optional": false
+            },
+            "pred": {
+                  "type": "string",
+                  "optional": false
+            },
+            "conf": {
+                  "type": "number",
+                  "optional": false
+            },
+            "time": {
+                  "type": "string",
+                  "optional": false
+            },
+            "correct": {
+                  "type": "boolean",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying inference feed data with animated visualizations and dark mode support.

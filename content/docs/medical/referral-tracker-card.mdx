@@ -1,0 +1,73 @@
+﻿---
+title: Referral Tracker Card - Care Coordination
+description: Monitor referral orders and specialist assignments. Track referral processing and care coordination.
+---
+
+# Referral Tracker Card
+The Referral Tracker Card Track patient referrals and specialist appointment status.
+
+## Preview
+<VectorMotionBlock group="medical" bid="ReferralTrackerCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/referral-tracker-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/referral-tracker-card.tsx" title="Referral Tracker Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    inboundCount: {
+      description: 'The count of inbound items.',
+      type: 'number' 
+    },
+    outboundCount: {
+      description: 'The count of outbound items.',
+      type: 'number' 
+    },
+    pendingCount: {
+      type: 'number' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ReferralData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

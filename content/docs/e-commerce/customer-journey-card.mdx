@@ -1,0 +1,57 @@
+﻿---
+title: Customer Journey Card - User Experience
+description: Visualize customer journey and touchpoints. Track user flow, behavior patterns, and conversion paths through your e-commerce site.
+---
+
+# Customer Journey Card
+The Customer Journey Card Visualize path to purchase and customer journey.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="CustomerJourneyCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/customer-journey-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/customer-journey-card.tsx" title="Customer Journey Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    steps: {
+      type: 'Step[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "icon": {
+                  "type": "React.ElementType",
+                  "optional": false
+            },
+            "status": {
+                  "type": "\"completed\" | \"current\" | \"next\"",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

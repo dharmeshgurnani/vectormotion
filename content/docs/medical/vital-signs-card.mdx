@@ -1,0 +1,80 @@
+﻿---
+title: Vital Signs Card - Patient Monitoring
+description: Monitor patient vital signs and health metrics. Track continuous monitoring and alert thresholds.
+---
+
+# Vital Signs Card
+The Vital Signs Card Track patient vital signs monitoring and trends.
+
+## Preview
+<VectorMotionBlock group="medical" bid="VitalSignsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/vital-signs-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/vital-signs-card.tsx" title="Vital Signs Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    heartRateData: {
+      description: 'Array of heart rate data points.',
+      type: 'HeartRateData[]' ,
+      schema: {
+            "t": {
+                  "type": "number",
+                  "optional": false
+            },
+            "hr": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    },
+    bloodPressureData: {
+      description: 'Array of blood pressure data points.',
+      type: 'BloodPressureData[]' ,
+      schema: {
+            "t": {
+                  "type": "number",
+                  "optional": false
+            },
+            "bp": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    },
+    currentHR: {
+      description: 'The current heart rate value.',
+      type: 'number' 
+    },
+    currentBP: {
+      description: 'The current blood pressure value.',
+      type: 'string' 
+    }
+  }}
+/>

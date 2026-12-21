@@ -1,0 +1,70 @@
+---
+title: Treasury Yield Card - Fixed Income
+description: Monitor treasury yields and fixed income securities. Track government bond performance.
+---
+
+# Finance Treasury Yield Card
+The Finance Treasury Yield Card displays current treasury bond yields across different maturities, helping investors track risk-free rates.
+
+## Preview
+<VectorMotionBlock group="finance" bid="TreasuryYieldCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-treasury-yield-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-treasury-yield-card.tsx" title="Finance Treasury Yield Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'YieldData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "val": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    },
+    invertedLabel: {
+      type: 'string' 
+    },
+    inverted: {
+      type: 'boolean' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying treasury yield data with animated visualizations and dark mode support.

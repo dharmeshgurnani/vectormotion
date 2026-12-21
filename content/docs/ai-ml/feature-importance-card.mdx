@@ -1,0 +1,62 @@
+---
+title: Feature Importance Card - ML Feature Analysis
+description: Visualize feature importance scores and contribution to model predictions. Analyze which features drive your machine learning model performance.
+---
+
+# Feature Importance Card
+The Feature Importance Card displays which features have the most impact on model predictions, helping teams understand model behavior and feature engineering priorities.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="FeatureImportanceCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/feature-importance-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/feature-importance-card.tsx" title="Feature Importance Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'FeatureData[]' ,
+      schema: {
+            "feature": {
+                  "type": "string",
+                  "optional": false
+            },
+            "importance": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    },
+    barColor: {
+      type: 'string' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying feature importance rankings with animated visualizations and dark mode support.

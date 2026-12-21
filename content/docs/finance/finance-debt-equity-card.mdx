@@ -1,0 +1,103 @@
+---
+title: Debt to Equity Card - Financial Leverage
+description: Monitor debt-to-equity ratios and leverage metrics. Track capital structure and financial stability.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Debt-to-Equity"
+  ratio:
+    type: string
+    description: 'The debt-to-equity ratio.'
+    default: "1.2x"
+  statusLabel:
+    type: string
+    description: 'The status label, like "Moderate".'
+    default: "Moderate"
+  leverage:
+    type: string
+    description: 'The leverage value.'
+    default: "1.2x"
+  industryAvg:
+    type: string
+    description: 'The industry average.'
+    default: "1.5x"
+  data:
+    type: DebtEquityData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance Debt to Equity Card
+The Finance Debt to Equity Card displays the company's debt-to-equity ratio, a key metric for assessing financial leverage and capital structure.
+
+## Preview
+<VectorMotionBlock group="finance" bid="DebtEquityCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-debt-equity-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-debt-equity-card.tsx" title="Finance Debt to Equity Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    ratio: {
+      type: 'string' 
+    },
+    statusLabel: {
+      type: 'string' 
+    },
+    leverage: {
+      type: 'string' 
+    },
+    industryAvg: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'DebtEquityData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

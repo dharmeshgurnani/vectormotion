@@ -1,0 +1,73 @@
+---
+title: Tax Estimation Card - Tax Planning
+description: Monitor tax estimates and tax liability. Track tax obligations and planning strategies.
+---
+
+# Finance Tax Estimation Card
+The Finance Tax Estimation Card provides tax liability estimates based on income and deductions, helping users plan for tax obligations.
+
+## Preview
+<VectorMotionBlock group="finance" bid="TaxEstimationCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-tax-estimation-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-tax-estimation-card.tsx" title="Finance Tax Estimation Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    paidAmount: {
+      type: 'number' 
+    },
+    estimatedAmount: {
+      type: 'number' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'TaxData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    },
+    nextQuarterLabel: {
+      type: 'string' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying tax estimation data with animated visualizations and dark mode support.

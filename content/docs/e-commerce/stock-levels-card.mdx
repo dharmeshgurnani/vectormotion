@@ -1,0 +1,73 @@
+﻿---
+title: Stock Levels Card - Real-time Inventory
+description: Monitor real-time stock levels and inventory availability. Track inventory quantities by location.
+---
+
+# Stock Levels Card
+The Stock Levels Card Monitor real-time inventory levels across products.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="StockLevelsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/stock-levels-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/stock-levels-card.tsx" title="Stock Levels Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    totalUnits: {
+      description: 'The total number of units.',
+      type: 'string' 
+    },
+    lowStockItems: {
+      description: 'Array of low stock items.',
+      type: 'number' 
+    },
+    products: {
+      description: 'Array of product data.',
+      type: 'Product[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "stock": {
+                  "type": "number",
+                  "optional": false
+            },
+            "status": {
+                  "type": "\"good\" | \"low\" | \"critical\"",
+                  "optional": false
+            },
+            "max": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

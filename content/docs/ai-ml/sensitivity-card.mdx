@@ -1,0 +1,63 @@
+---
+title: Sensitivity Card - Model Responsiveness
+description: Monitor model sensitivity metrics and response characteristics. Analyze model behavior changes and system responsiveness.
+---
+
+# Sensitivity Card
+The Sensitivity Card displays model sensitivity (recall) metrics, showing the model's ability to correctly identify positive cases.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="SensitivityCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/sensitivity-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/sensitivity-card.tsx" title="Sensitivity Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'SensitivityData[]' ,
+      schema: {
+            "param": {
+                  "type": "string",
+                  "optional": false
+            },
+            "sens": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fullMark": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying sensitivity metrics with animated visualizations and dark mode support.

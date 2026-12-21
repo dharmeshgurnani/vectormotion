@@ -1,0 +1,71 @@
+﻿---
+title: Imaging Status Card - Radiology Services
+description: Monitor imaging order status and radiology queue. Track MRI, CT, and X-ray turnaround times.
+---
+
+# Imaging Status Card
+The Imaging Status Card Track medical imaging orders, scheduling, and completion status.
+
+## Preview
+<VectorMotionBlock group="medical" bid="ImagingStatusCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/imaging-status-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/imaging-status-card.tsx" title="Imaging Status Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    totalScans: {
+      type: 'number' 
+    },
+    activeScanner: {
+      type: 'string' 
+    },
+    activeScannerStatus: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ImagingData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

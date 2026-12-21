@@ -1,0 +1,69 @@
+---
+title: Curriculum Progress Card - Program Planning
+description: Track curriculum development and implementation progress. Monitor educational program updates and curriculum milestones.
+---
+
+# Curriculum Progress Card
+The Curriculum Progress Card displays curriculum and syllabus coverage progress, showing how much of the planned content has been covered.
+
+## Preview
+<VectorMotionBlock group="education" bid="CurriculumProgressCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/curriculum-progress-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/curriculum-progress-card.tsx" title="Curriculum Progress Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps teachers track curriculum coverage, ensuring all required topics are covered before exams and assessments.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    progressValue: {
+      type: 'string' 
+    },
+    progressLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'CurriculumData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

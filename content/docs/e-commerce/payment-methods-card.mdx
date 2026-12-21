@@ -1,0 +1,65 @@
+﻿---
+title: Payment Methods Card - Transaction Analysis
+description: Monitor payment method preferences and transaction distribution. Track payment processing and alternative payment options.
+---
+
+# Payment Methods Card
+The Payment Methods Card Monitor payment method distribution and transaction counts.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="PaymentMethodsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/payment-methods-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/payment-methods-card.tsx" title="Payment Methods Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    methods: {
+      description: 'Array of payment method data.',
+      type: 'Method[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "transactions": {
+                  "type": "number",
+                  "optional": false
+            },
+            "percentage": {
+                  "type": "number",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

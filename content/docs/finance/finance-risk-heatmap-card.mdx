@@ -1,0 +1,76 @@
+---
+title: Risk Heatmap Card - Risk Analysis
+description: Visualize financial risks across categories. Monitor risk exposure and mitigation strategies.
+---
+
+# Finance Risk Heatmap Card
+The Finance Risk Heatmap Card displays a visual representation of financial risks across different categories, helping teams identify and prioritize risk management.
+
+## Preview
+<VectorMotionBlock group="finance" bid="RiskHeatmapCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-risk-heatmap-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-risk-heatmap-card.tsx" title="Finance Risk Heatmap Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'RiskData[]' ,
+      schema: {
+            "x": {
+                  "type": "number",
+                  "optional": false
+            },
+            "y": {
+                  "type": "number",
+                  "optional": false
+            },
+            "z": {
+                  "type": "number",
+                  "optional": false
+            },
+            "risk": {
+                  "type": "string",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying risk heatmap data with animated visualizations and dark mode support.

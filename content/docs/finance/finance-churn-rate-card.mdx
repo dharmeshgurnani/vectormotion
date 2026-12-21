@@ -1,0 +1,97 @@
+---
+title: Churn Rate Card - Customer Retention
+description: Monitor customer churn rate and retention metrics. Track customer loss and lifetime value impact.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Churn Rate"
+  value:
+    type: string
+    description: 'The churn rate value.'
+    default: "2.4%"
+  trend:
+    type: string
+    description: 'The trend of the churn rate.'
+    default: "-0.2% vs last mo"
+  retentionRate:
+    type: string
+    description: 'The retention rate.'
+    default: "97.6%"
+  data:
+    type: ChurnData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance Churn Rate Card
+The Finance Churn Rate Card monitors customer retention by tracking churn rate, helping subscription businesses understand and reduce customer attrition.
+
+## Preview
+<VectorMotionBlock group="finance" bid="ChurnRateCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-churn-rate-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-churn-rate-card.tsx" title="Finance Churn Rate Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    value: {
+      description: 'The primary value or metric displayed.',
+      type: 'string' 
+    },
+    trend: {
+      type: 'string' 
+    },
+    retentionRate: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ChurnData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

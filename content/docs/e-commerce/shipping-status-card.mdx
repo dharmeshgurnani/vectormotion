@@ -1,0 +1,69 @@
+﻿---
+title: Shipping Status Card - Logistics Tracking
+description: Track shipping status and delivery progress. Monitor package tracking and customer notifications.
+---
+
+# Shipping Status Card
+The Shipping Status Card Monitor delivery tracking and shipping progress.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="ShippingStatusCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/shipping-status-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/shipping-status-card.tsx" title="Shipping Status Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    activeShipments: {
+      description: 'The count of active shipments.',
+      type: 'number' 
+    },
+    shipments: {
+      description: 'Array of shipment data.',
+      type: 'Shipment[]' ,
+      schema: {
+            "id": {
+                  "type": "string",
+                  "optional": false
+            },
+            "status": {
+                  "type": "string",
+                  "optional": false
+            },
+            "location": {
+                  "type": "string",
+                  "optional": false
+            },
+            "progress": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

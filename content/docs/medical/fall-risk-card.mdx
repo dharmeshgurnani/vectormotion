@@ -1,0 +1,68 @@
+﻿---
+title: Fall Risk Card - Patient Safety
+description: Monitor patient fall risk assessments and prevention measures. Track fall incidents and safety protocols.
+---
+
+# Fall Risk Card
+The Fall Risk Card Track patient fall risk assessments and prevention measures.
+
+## Preview
+<VectorMotionBlock group="medical" bid="FallRiskCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/fall-risk-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/fall-risk-card.tsx" title="Fall Risk Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    highRiskCount: {
+      type: 'number' 
+    },
+    precautionsActive: {
+      type: 'boolean' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'RiskLevel[]' ,
+      schema: {
+            "level": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

@@ -1,0 +1,88 @@
+---
+title: Quick Ratio Card - Liquidity Analysis
+description: Monitor quick ratio and short-term liquidity. Track ability to meet short-term obligations.
+---
+
+# Finance Quick Ratio Card
+The Finance Quick Ratio Card displays the quick ratio (acid-test ratio), measuring a company's ability to meet short-term obligations with liquid assets.
+
+## Preview
+<VectorMotionBlock group="finance" bid="QuickRatioCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-quick-ratio-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-quick-ratio-card.tsx" title="Finance Quick Ratio Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    ratio: {
+      type: 'string' 
+    },
+    ratioStatus: {
+      type: 'string' 
+    },
+    acidTestLabel: {
+      type: 'string' 
+    },
+    acidTestStatus: {
+      type: 'string' 
+    },
+    liquidAssetsLabel: {
+      type: 'string' 
+    },
+    liquidAssetsValue: {
+      type: 'string' 
+    },
+    currentLiabLabel: {
+      type: 'string' 
+    },
+    currentLiabValue: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'QuickRatioData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying quick ratio metrics with animated visualizations and dark mode support.

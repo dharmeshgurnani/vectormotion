@@ -1,0 +1,67 @@
+---
+title: Class Supplies Card - Resource Management
+description: Track classroom supply inventory and resource requests. Monitor supply fulfillment and procurement status.
+---
+
+# Class Supplies Card
+The Class Supplies Card displays classroom supply inventory status, showing which items are in stock, low, or need refilling.
+
+## Preview
+<VectorMotionBlock group="education" bid="ClassSuppliesCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/class-supplies-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/class-supplies-card.tsx" title="Class Supplies Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps teachers and administrators track classroom supplies, ensuring materials are available when needed.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    itemCount: {
+      description: 'The count of items.',
+      type: 'number' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'SupplyData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

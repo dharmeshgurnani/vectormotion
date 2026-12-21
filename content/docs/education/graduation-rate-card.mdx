@@ -1,0 +1,67 @@
+---
+title: Graduation Rate Card - Student Success
+description: Monitor graduation rates and student completion. Track academic progress toward graduation goals.
+---
+
+# Graduation Rate Card
+The Graduation Rate Card displays projected graduation rates with year-over-year comparisons and class information.
+
+## Preview
+<VectorMotionBlock group="education" bid="GraduationRateCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/graduation-rate-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/graduation-rate-card.tsx" title="Graduation Rate Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps administrators track graduation rates and monitor institutional success metrics over time.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    rateValue: {
+      description: 'The rate or rating value.',
+      type: 'string' 
+    },
+    rateTrend: {
+      description: 'The trend direction of the rate.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'GraduationData[]' ,
+      schema: {
+            "year": {
+                  "type": "string",
+                  "optional": false
+            },
+            "rate": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

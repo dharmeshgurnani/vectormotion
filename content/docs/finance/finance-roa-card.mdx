@@ -1,0 +1,82 @@
+---
+title: Return on Assets Card - Asset Returns
+description: Monitor return on assets and asset profitability. Track ROA metrics and efficiency.
+---
+
+# Finance ROA Card
+The Finance ROA Card displays Return on Assets metrics, measuring how efficiently a company uses its assets to generate profit.
+
+## Preview
+<VectorMotionBlock group="finance" bid="ROACard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-roa-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-roa-card.tsx" title="Finance ROA Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    roaLabel: {
+      type: 'string' 
+    },
+    roaChange: {
+      type: 'string' 
+    },
+    efficiencyLabel: {
+      type: 'string' 
+    },
+    efficiencyStatus: {
+      type: 'string' 
+    },
+    netIncomeLabel: {
+      type: 'string' 
+    },
+    assetsLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ROAData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying ROA metrics with animated visualizations and dark mode support.

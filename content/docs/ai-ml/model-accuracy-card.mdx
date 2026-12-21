@@ -1,0 +1,69 @@
+---
+title: Model Accuracy Card - ML Performance Metrics
+description: Track machine learning model accuracy, precision, recall, and F1 scores. Monitor model performance degradation and retraining needs.
+---
+
+# Model Accuracy Card
+The Model Accuracy Card displays model accuracy scores and trends over time, helping teams monitor model performance.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="ModelAccuracyCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/model-accuracy-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/model-accuracy-card.tsx" title="Model Accuracy Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'AccuracyData[]' ,
+      schema: {
+            "metric": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fullMark": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    },
+    accuracyValue: {
+      type: 'string' 
+    },
+    f1ScoreValue: {
+      type: 'string' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying model accuracy data with animated visualizations and dark mode support.

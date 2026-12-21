@@ -1,0 +1,62 @@
+---
+title: Asset Allocation Drift Card - Portfolio Management
+description: Monitor portfolio drift from target asset allocation. Track rebalancing needs and investment performance.
+---
+
+# Finance Asset Allocation Drift Card
+The Finance Asset Allocation Drift Card tracks how your current portfolio allocation compares to target allocations, helping investors maintain their desired asset mix and rebalance when necessary.
+
+## Preview
+<VectorMotionBlock group="finance" bid="AssetAllocationDriftCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-asset-allocation-drift-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-asset-allocation-drift-card.tsx" title="Finance Asset Allocation Drift Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    driftValue: {
+      type: 'string' 
+    },
+    driftLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'DataItem[]' ,
+      schema: {
+            "asset": {
+                  "type": "string",
+                  "optional": false
+            },
+            "drift": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

@@ -1,0 +1,65 @@
+﻿---
+title: Delivery Time Card - Logistics Analytics
+description: Monitor average delivery times and fulfillment timelines. Track shipping performance and customer delivery satisfaction.
+---
+
+# Delivery Time Card
+The Delivery Time Card Analyze shipping time and delivery performance.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="DeliveryTimeCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/delivery-time-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/delivery-time-card.tsx" title="Delivery Time Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    averageDeliveryTime: {
+      description: 'The average delivery time in days.',
+      type: 'string' 
+    },
+    zones: {
+      description: 'Array of delivery zone data.',
+      type: 'Zone[]' ,
+      schema: {
+            "zone": {
+                  "type": "string",
+                  "optional": false
+            },
+            "avgTime": {
+                  "type": "string",
+                  "optional": false
+            },
+            "onTime": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

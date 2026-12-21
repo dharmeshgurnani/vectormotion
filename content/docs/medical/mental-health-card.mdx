@@ -1,0 +1,74 @@
+﻿---
+title: Mental Health Card - Behavioral Health
+description: Monitor mental health services and patient outcomes. Track behavioral health metrics and treatment progress.
+---
+
+# Mental Health Card
+The Mental Health Card Track mental health patient assessments and treatment progress.
+
+## Preview
+<VectorMotionBlock group="medical" bid="MentalHealthCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/mental-health-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/mental-health-card.tsx" title="Mental Health Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    wellnessScore: {
+      description: 'The wellness score value.',
+      type: 'number' 
+    },
+    bedsOccupied: {
+      description: 'The count of occupied beds.',
+      type: 'string' 
+    },
+    consults: {
+      description: 'Array of consultation items.',
+      type: 'number' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'MentalHealthData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

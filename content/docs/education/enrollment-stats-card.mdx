@@ -1,0 +1,66 @@
+---
+title: Enrollment Stats Card - Student Population
+description: Monitor enrollment numbers and student population trends. Track grade level distribution and enrollment growth.
+---
+
+# Enrollment Stats Card
+The Enrollment Stats Card displays total student enrollment with year-over-year growth metrics and academic year information.
+
+## Preview
+<VectorMotionBlock group="education" bid="EnrollmentStatsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/enrollment-stats-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/enrollment-stats-card.tsx" title="Enrollment Stats Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component provides key enrollment metrics, helping administrators understand student population trends and growth.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    totalStudents: {
+      description: 'The total number of students.',
+      type: 'string' 
+    },
+    trend: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'EnrollmentData[]' ,
+      schema: {
+            "year": {
+                  "type": "string",
+                  "optional": false
+            },
+            "students": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

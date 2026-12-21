@@ -1,0 +1,90 @@
+---
+title: Interest Coverage Card - Debt Service
+description: Monitor interest coverage ratios and debt obligations. Track ability to service debt payments.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Solvency"
+  description:
+    type: string
+    description: 'The subtitle/description displayed in the block header.'
+    default: "Interest Coverage"
+  value:
+    type: number
+    description: 'The current interest coverage ratio value.'
+    default: 4.2
+  max:
+    type: number
+    description: 'The maximum value for the gauge.'
+    default: 6.0
+  statusText:
+    type: string
+    description: 'The status text, like "Healthy (> 3.0x)".'
+    default: "Healthy (> 3.0x)"
+  statusSubtext:
+    type: string
+    description: 'The subtext for the status.'
+    default: "EBIT / Interest Exp"
+---
+
+# Finance Interest Coverage Card
+The Finance Interest Coverage Card displays the interest coverage ratio, measuring a company's ability to pay interest on outstanding debt.
+
+## Preview
+<VectorMotionBlock group="finance" bid="InterestCoverageCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-interest-coverage-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-interest-coverage-card.tsx" title="Finance Interest Coverage Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    value: {
+      description: 'The primary value or metric displayed.',
+      type: 'number' 
+    },
+    max: {
+      type: 'number' 
+    },
+    statusText: {
+      type: 'string' 
+    },
+    statusSubtext: {
+      type: 'string' 
+    }
+  }}
+/>

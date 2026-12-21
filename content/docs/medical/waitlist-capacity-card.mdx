@@ -1,0 +1,84 @@
+﻿---
+title: Waitlist Capacity Card - Scheduling
+description: Monitor waitlist status and appointment availability. Track waiting times and scheduling capacity.
+---
+
+# Waitlist Capacity Card
+The Waitlist Capacity Card Monitor patient waitlist capacity and scheduling availability.
+
+## Preview
+<VectorMotionBlock group="medical" bid="WaitlistCapacityCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/waitlist-capacity-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/waitlist-capacity-card.tsx" title="Waitlist Capacity Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    capacityData: {
+      description: 'Array of capacity data.',
+      type: 'CapacityData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    },
+    capacityStatus: {
+      description: 'The status of capacity.',
+      type: 'string' 
+    },
+    capacityLabel: {
+      description: 'Label for capacity information.',
+      type: 'string' 
+    },
+    departments: {
+      description: 'Array of department items.',
+      type: 'WaitlistDepartment[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

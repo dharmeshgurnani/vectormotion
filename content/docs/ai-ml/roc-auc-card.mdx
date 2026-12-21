@@ -1,0 +1,65 @@
+---
+title: ROC-AUC Card - Model Classification Performance
+description: Visualize ROC curves and AUC scores for classification models. Evaluate model discrimination ability and threshold optimization.
+---
+
+# ROC AUC Card
+The ROC AUC Card displays Receiver Operating Characteristic and Area Under Curve metrics, helping teams evaluate binary classification model performance.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="ROCAUCCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/roc-auc-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/roc-auc-card.tsx" title="ROC AUC Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    aucScore: {
+      type: 'number' 
+    },
+    qualityLabel: {
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'RocData[]' ,
+      schema: {
+            "x": {
+                  "type": "number",
+                  "optional": false
+            },
+            "y": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying ROC AUC metrics with animated visualizations and dark mode support.

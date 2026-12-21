@@ -1,0 +1,64 @@
+﻿---
+title: Product Performance Card - Sales Analytics
+description: Track individual product performance and sales metrics. Monitor product popularity and revenue contribution.
+---
+
+# Product Performance Card
+The Product Performance Card Track product metrics and performance indicators.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="ProductPerformanceCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/product-performance-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/product-performance-card.tsx" title="Product Performance Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    metrics: {
+      type: 'Metric[]' ,
+      schema: {
+            "label": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "string",
+                  "optional": false
+            },
+            "change": {
+                  "type": "string",
+                  "optional": false
+            },
+            "trend": {
+                  "type": "\"up\" | \"down\"",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

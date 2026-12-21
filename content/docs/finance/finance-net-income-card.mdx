@@ -1,0 +1,103 @@
+---
+title: Net Income Card - Bottom Line
+description: Monitor net income and profitability. Track earnings after all expenses and taxes.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Net Income"
+  totalIncome:
+    type: string
+    description: 'The total net income.'
+    default: "$41.7k"
+  incomeLabel:
+    type: string
+    description: 'The label for the income.'
+    default: "YTD"
+  profitLabel:
+    type: string
+    description: 'The label for the profit.'
+    default: "+12.4% Profit"
+  targetLabel:
+    type: string
+    description: 'The label for the target.'
+    default: "Target: $40k"
+  data:
+    type: NetIncomeData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance Net Income Card
+The Finance Net Income Card displays net income metrics and trends, showing the company's bottom-line profitability after all expenses.
+
+## Preview
+<VectorMotionBlock group="finance" bid="NetIncomeCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-net-income-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-net-income-card.tsx" title="Finance Net Income Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    totalIncome: {
+      type: 'string' 
+    },
+    incomeLabel: {
+      type: 'string' 
+    },
+    profitLabel: {
+      type: 'string' 
+    },
+    targetLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'NetIncomeData[]' ,
+      schema: {
+            "month": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "margin": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

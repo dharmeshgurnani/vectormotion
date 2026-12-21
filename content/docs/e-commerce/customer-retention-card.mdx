@@ -1,0 +1,68 @@
+﻿---
+title: Customer Retention Card - Loyalty Metrics
+description: Track customer retention rates and repeat purchase behavior. Monitor churn and loyalty program effectiveness.
+---
+
+# Customer Retention Card
+The Customer Retention Card Monitor customer retention rates and loyalty.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="CustomerRetentionCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/customer-retention-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/customer-retention-card.tsx" title="Customer Retention Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    retentionRate: {
+      type: 'string' 
+    },
+    retentionRateChange: {
+      description: 'The change in retention rate.',
+      type: 'number' 
+    },
+    cohorts: {
+      description: 'Array of cohort data.',
+      type: 'Cohort[]' ,
+      schema: {
+            "month": {
+                  "type": "string",
+                  "optional": false
+            },
+            "retention": {
+                  "type": "number",
+                  "optional": false
+            },
+            "customers": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

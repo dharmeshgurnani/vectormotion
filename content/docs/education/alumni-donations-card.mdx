@@ -1,0 +1,66 @@
+---
+title: Alumni Donations Card - Fundraising Dashboard
+description: Track alumni fundraising progress and donation goals. Monitor year-to-date fundraising and donor engagement metrics.
+---
+
+# Alumni Donations Card
+The Alumni Donations Card displays fundraising progress, showing total raised year-to-date and progress toward annual goals.
+
+## Preview
+<VectorMotionBlock group="education" bid="AlumniDonationsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/alumni-donations-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/alumni-donations-card.tsx" title="Alumni Donations Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps track alumni fundraising efforts and visualize progress toward financial goals for educational institutions.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    totalDonation: {
+      description: 'The total donation amount.',
+      type: 'string' 
+    },
+    trend: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'DonationData[]' ,
+      schema: {
+            "month": {
+                  "type": "string",
+                  "optional": false
+            },
+            "amount": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

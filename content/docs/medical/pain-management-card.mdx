@@ -1,0 +1,66 @@
+﻿---
+title: Pain Management Card - Patient Care
+description: Monitor pain management programs and patient pain scores. Track pain relief interventions and patient comfort metrics.
+---
+
+# Pain Management Card
+The Pain Management Card Track patient pain levels and management interventions.
+
+## Preview
+<VectorMotionBlock group="medical" bid="PainManagementCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/pain-management-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/pain-management-card.tsx" title="Pain Management Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'PainData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            },
+            "iconType": {
+                  "type": "'Smile' | 'Meh' | 'Frown'",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

@@ -1,0 +1,68 @@
+---
+title: Data Quality Card - Data Validation Dashboard
+description: Monitor data quality metrics, validation results, and data integrity checks. Track missing values, outliers, and data health across your pipeline.
+---
+
+# Data Quality Card
+The Data Quality Card displays data quality metrics including completeness, accuracy, and validity scores to ensure high-quality training and inference data.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="DataQualityCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/data-quality-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/data-quality-card.tsx" title="Data Quality Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    checksPassedCount: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'QualityMetric[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    },
+    scanTime: {
+      type: 'string' 
+    },
+    rowCount: {
+      type: 'string' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying data quality metrics with animated visualizations and dark mode support.

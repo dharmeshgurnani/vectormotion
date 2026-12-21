@@ -1,0 +1,99 @@
+---
+title: Gross Profit Card - Profitability
+description: Monitor gross profit and profit margins. Track cost of goods sold and gross profit trends.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Gross Profit"
+  amount:
+    type: string
+    description: 'The gross profit amount.'
+    default: "$50k"
+  perLabel:
+    type: string
+    description: 'The label for the period.'
+    default: "/mo"
+  change:
+    type: string
+    description: 'The change in gross profit.'
+    default: "+22% YoY"
+  marginLabel:
+    type: string
+    description: 'The label for the margin.'
+    default: "Margin: 68%"
+  data:
+    type: ProfitData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance Gross Profit Card
+The Finance Gross Profit Card displays gross profit and margin metrics, helping businesses assess profitability before operating expenses.
+
+## Preview
+<VectorMotionBlock group="finance" bid="GrossProfitCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-gross-profit-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-gross-profit-card.tsx" title="Finance Gross Profit Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    amount: {
+      type: 'string' 
+    },
+    perLabel: {
+      type: 'string' 
+    },
+    change: {
+      type: 'string' 
+    },
+    marginLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ProfitData[]' ,
+      schema: {
+            "month": {
+                  "type": "string",
+                  "optional": false
+            },
+            "val": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

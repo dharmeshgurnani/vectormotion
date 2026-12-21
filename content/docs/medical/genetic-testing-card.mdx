@@ -1,0 +1,68 @@
+﻿---
+title: Genetic Testing Card - Genomics
+description: Monitor genetic testing orders and results. Track genomic analysis and personalized medicine applications.
+---
+
+# Genetic Testing Card
+The Genetic Testing Card Monitor genetic testing orders, results, and turnaround times.
+
+## Preview
+<VectorMotionBlock group="medical" bid="GeneticTestingCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/genetic-testing-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/genetic-testing-card.tsx" title="Genetic Testing Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    activeCount: {
+      type: 'number' 
+    },
+    completedCount: {
+      description: 'The count of completed items.',
+      type: 'number' 
+    },
+    panels: {
+      type: 'GeneticPanel[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "status": {
+                  "type": "'processing' | 'completed'",
+                  "optional": false
+            },
+            "daysLeft": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

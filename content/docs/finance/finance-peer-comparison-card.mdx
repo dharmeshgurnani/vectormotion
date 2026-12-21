@@ -1,0 +1,89 @@
+---
+title: Peer Comparison Card - Competitive Analysis
+description: Monitor competitive peer performance and benchmarking. Track comparative financial metrics.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Peer Rank"
+  rank:
+    type: string
+    description: 'The rank of the company.'
+    default: "#2"
+  rankLabel:
+    type: string
+    description: 'The label for the rank.'
+    default: "Market Share"
+  data:
+    type: PeerData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance Peer Comparison Card
+The Finance Peer Comparison Card benchmarks company performance against industry peers, providing competitive context for financial metrics.
+
+## Preview
+<VectorMotionBlock group="finance" bid="PeerComparisonCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-peer-comparison-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-peer-comparison-card.tsx" title="Finance Peer Comparison Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    rank: {
+      type: 'string' 
+    },
+    rankLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'PeerData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "highlight": {
+                  "type": "boolean",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

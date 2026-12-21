@@ -1,0 +1,89 @@
+---
+title: ESG Score Card - Sustainability Metrics
+description: Monitor environmental, social, and governance (ESG) performance scores. Track sustainability initiatives and ESG compliance.
+params:
+  isInteractive:
+    type: boolean
+    description: Monitor environmental, social, and governance (ESG) performance scores. Track sustainability initiatives and ESG compliance.
+    default: true
+  className:
+    type: string
+    description: Monitor environmental, social, and governance (ESG) performance scores. Track sustainability initiatives and ESG compliance.
+  label:
+    type: string
+    description: Monitor environmental, social, and governance (ESG) performance scores. Track sustainability initiatives and ESG compliance.
+    default: "ESG Score"
+  score:
+    type: string
+    description: Monitor environmental, social, and governance (ESG) performance scores. Track sustainability initiatives and ESG compliance.
+    default: "A-"
+  rankLabel:
+    type: string
+    description: Monitor environmental, social, and governance (ESG) performance scores. Track sustainability initiatives and ESG compliance.
+    default: "Top 10%"
+  data:
+    type: EsgData[]
+    description: Monitor environmental, social, and governance (ESG) performance scores. Track sustainability initiatives and ESG compliance.
+---
+
+# Finance ESG Score Card
+The Finance ESG Score Card displays ESG (Environmental, Social, and Governance) ratings, helping investors assess corporate sustainability and ethical practices.
+
+## Preview
+<VectorMotionBlock group="finance" bid="ESGScoreCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-esg-score-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-esg-score-card.tsx" title="Finance ESG Score Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    score: {
+      type: 'string' 
+    },
+    rankLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'EsgData[]' ,
+      schema: {
+            "subject": {
+                  "type": "string",
+                  "optional": false
+            },
+            "A": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fullMark": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

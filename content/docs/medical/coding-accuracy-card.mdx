@@ -1,0 +1,74 @@
+﻿---
+title: Coding Accuracy Card - Medical Coding
+description: Monitor medical coding accuracy and compliance. Track coding quality and billing accuracy metrics.
+---
+
+# Coding Accuracy Card
+The Coding Accuracy Card Monitor medical coding accuracy rates and compliance metrics.
+
+## Preview
+<VectorMotionBlock group="medical" bid="CodingAccuracyCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/coding-accuracy-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/coding-accuracy-card.tsx" title="Coding Accuracy Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    accuracyValue: {
+      type: 'number' 
+    },
+    topQueryName: {
+      type: 'string' 
+    },
+    topQueryCount: {
+      type: 'number' 
+    },
+    reviewedCount: {
+      type: 'number' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'AccuracyData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

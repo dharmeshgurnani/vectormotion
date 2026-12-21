@@ -1,0 +1,67 @@
+---
+title: Library Due Date Card - Book Management
+description: Track library book due dates and overdue materials. Monitor circulation and library resource usage.
+---
+
+# Library Due Date Card
+The Library Due Date Card displays books currently on loan with due date information and overdue warnings.
+
+## Preview
+<VectorMotionBlock group="education" bid="LibraryDueDateCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/library-due-date-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/library-due-date-card.tsx" title="Library Due Date Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps students track their library book loans and due dates, preventing overdue fines.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    totalBooks: {
+      description: 'The total number of books.',
+      type: 'number' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'DueDateData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

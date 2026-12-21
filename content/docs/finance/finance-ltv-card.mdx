@@ -1,0 +1,103 @@
+---
+title: Loan-to-Value Card - Real Estate Finance
+description: Monitor loan-to-value ratios and property valuations. Track mortgage metrics and lending risk.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "LTV"
+  ltv:
+    type: string
+    description: 'The Customer Lifetime Value.'
+    default: "$1,580"
+  ltvLabel:
+    type: string
+    description: 'The label for the LTV.'
+    default: "High Value"
+  ratioLabel:
+    type: string
+    description: 'The label for the LTV:CAC ratio.'
+    default: "LTV:CAC Ratio"
+  ratioValue:
+    type: string
+    description: 'The value of the LTV:CAC ratio.'
+    default: "4.5x"
+  data:
+    type: LTVData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance LTV Card
+The Finance LTV Card displays Customer Lifetime Value metrics, helping businesses understand the long-term value of their customer relationships.
+
+## Preview
+<VectorMotionBlock group="finance" bid="LTVCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-ltv-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-ltv-card.tsx" title="Finance LTV Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    ltv: {
+      type: 'string' 
+    },
+    ltvLabel: {
+      type: 'string' 
+    },
+    ratioLabel: {
+      type: 'string' 
+    },
+    ratioValue: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'LTVData[]' ,
+      schema: {
+            "month": {
+                  "type": "string",
+                  "optional": false
+            },
+            "ltv": {
+                  "type": "number",
+                  "optional": false
+            },
+            "cac": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

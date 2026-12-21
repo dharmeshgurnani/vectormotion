@@ -1,0 +1,66 @@
+---
+title: Hyperparameter Card - Model Configuration
+description: Track hyperparameter configurations and optimization results. Manage learning rates, batch sizes, and other ML model training parameters.
+---
+
+# Hyperparameter Card
+The Hyperparameter Card displays current hyperparameter settings and allows comparison of different configurations for model tuning.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="HyperparameterCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/hyperparameter-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/hyperparameter-card.tsx" title="Hyperparameter Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    comparisonLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'HyperparameterData[]' ,
+      schema: {
+            "param": {
+                  "type": "string",
+                  "optional": false
+            },
+            "current": {
+                  "type": "number",
+                  "optional": false
+            },
+            "best": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fullMark": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying hyperparameter settings with animated visualizations and dark mode support.

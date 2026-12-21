@@ -1,0 +1,66 @@
+﻿---
+title: Cost Per Case Card - Cost Analysis
+description: Analyze cost per case metrics and expense tracking. Monitor case-based financial performance.
+---
+
+# Cost Per Case Card
+The Cost Per Case Card Track average cost per case across different medical procedures.
+
+## Preview
+<VectorMotionBlock group="medical" bid="CostPerCaseCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/cost-per-case-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/cost-per-case-card.tsx" title="Cost Per Case Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    currentCost: {
+      type: 'string' 
+    },
+    trend: {
+      type: 'string' 
+    },
+    comparisonLabel: {
+      type: 'string' 
+    },
+    comparisonValue: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'CostData[]' ,
+      schema: {
+            "value": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

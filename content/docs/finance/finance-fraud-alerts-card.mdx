@@ -1,0 +1,103 @@
+---
+title: Fraud Alerts Card - Risk Management
+description: Monitor fraud alerts and suspicious transactions. Track fraud detection and compliance violations.
+params:
+  isInteractive:
+    type: boolean
+    description: Monitor fraud alerts and suspicious transactions. Track fraud detection and compliance violations.
+    default: true
+  className:
+    type: string
+    description: Monitor fraud alerts and suspicious transactions. Track fraud detection and compliance violations.
+  label:
+    type: string
+    description: Monitor fraud alerts and suspicious transactions. Track fraud detection and compliance violations.
+    default: "Security Alerts"
+  alertCount:
+    type: string
+    description: Monitor fraud alerts and suspicious transactions. Track fraud detection and compliance violations.
+    default: "3"
+  alertLabel:
+    type: string
+    description: Monitor fraud alerts and suspicious transactions. Track fraud detection and compliance violations.
+    default: "High Risk"
+  alertDetailsTitle:
+    type: string
+    description: Monitor fraud alerts and suspicious transactions. Track fraud detection and compliance violations.
+    default: "Suspicious Login"
+  alertDetailsLocation:
+    type: string
+    description: Monitor fraud alerts and suspicious transactions. Track fraud detection and compliance violations.
+    default: "Lagos, NG • IP Blocked"
+  data:
+    type: AlertData[]
+    description: Monitor fraud alerts and suspicious transactions. Track fraud detection and compliance violations.
+---
+
+# Finance Fraud Alerts Card
+The Finance Fraud Alerts Card displays potential fraud alerts and suspicious transactions, helping businesses protect against financial fraud.
+
+## Preview
+<VectorMotionBlock group="finance" bid="FraudAlertsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-fraud-alerts-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-fraud-alerts-card.tsx" title="Finance Fraud Alerts Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    alertCount: {
+      type: 'string' 
+    },
+    alertLabel: {
+      type: 'string' 
+    },
+    alertDetailsTitle: {
+      type: 'string' 
+    },
+    alertDetailsLocation: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'AlertData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

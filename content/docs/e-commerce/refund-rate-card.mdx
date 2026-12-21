@@ -1,0 +1,73 @@
+﻿---
+title: Refund Rate Card - Returns Management
+description: Monitor refund rates and return reasons. Track customer satisfaction and product quality issues.
+---
+
+# Refund Rate Card
+The Refund Rate Card Track refund rates and return analytics.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="RefundRateCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/refund-rate-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/refund-rate-card.tsx" title="Refund Rate Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    currentRate: {
+      description: 'The current rate value.',
+      type: 'number' 
+    },
+    avgRate: {
+      description: 'The average rate value.',
+      type: 'number' 
+    },
+    totalRefunds: {
+      description: 'The total refund amount.',
+      type: 'string' 
+    },
+    refundAmount: {
+      description: 'The refund amount value.',
+      type: 'string' 
+    },
+    weeklyData: {
+      description: 'Array of weekly data points.',
+      type: 'WeeklyData[]' ,
+      schema: {
+            "week": {
+                  "type": "string",
+                  "optional": false
+            },
+            "rate": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

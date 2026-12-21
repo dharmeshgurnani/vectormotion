@@ -1,0 +1,95 @@
+---
+title: Homework Status Card - Assignment Tracking
+description: Monitor homework submission status and completion rates. Track assignment deadlines and student progress.
+---
+
+# Homework Status Card
+The Homework Status Card displays weekly homework status, showing completed, pending, and late assignments.
+
+## Preview
+<VectorMotionBlock group="education" bid="HomeworkStatusCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/homework-status-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/homework-status-card.tsx" title="Homework Status Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps students track their homework completion status, providing a clear view of assignments by status.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'HomeworkData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    },
+    overallProgress: {
+      description: 'The overall progress percentage.',
+      type: 'string' 
+    },
+    completedLabel: {
+      description: 'Label for completed items.',
+      type: 'string' 
+    },
+    completedValue: {
+      description: 'The value or count of completed items.',
+      type: 'string' 
+    },
+    pendingLabel: {
+      description: 'Label for pending items.',
+      type: 'string' 
+    },
+    pendingValue: {
+      description: 'The value or count of pending items.',
+      type: 'string' 
+    },
+    nextTaskLabel: {
+      description: 'Label for the next task.',
+      type: 'string' 
+    },
+    nextTaskName: {
+      description: 'The name or title of the next task.',
+      type: 'string' 
+    },
+    nextTaskDue: {
+      description: 'The due date of the next task.',
+      type: 'string' 
+    }
+  }}
+/>

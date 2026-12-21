@@ -1,0 +1,60 @@
+﻿---
+title: Maternity Ward Card - Obstetrics
+description: Monitor maternity unit operations and deliveries. Track obstetric metrics and maternal/fetal outcomes.
+---
+
+# Maternity Ward Card
+The Maternity Ward Card Track maternity ward occupancy, deliveries, and patient status.
+
+## Preview
+<VectorMotionBlock group="medical" bid="MaternityWardCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/maternity-ward-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/maternity-ward-card.tsx" title="Maternity Ward Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    birthCount: {
+      description: 'The count of births.',
+      type: 'number' 
+    },
+    todayCount: {
+      description: 'The count of items from today.',
+      type: 'string' 
+    },
+    laborActive: {
+      description: 'The count of active labor cases.',
+      type: 'number' 
+    },
+    inductionsScheduled: {
+      description: 'The count of scheduled inductions.',
+      type: 'number' 
+    }
+  }}
+/>

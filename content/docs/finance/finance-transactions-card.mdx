@@ -1,0 +1,87 @@
+---
+title: Transactions Card - Transaction History
+description: Monitor transaction history and financial activity. Track all transactions and cash movements.
+---
+
+# Finance Transactions Card
+The Finance Transactions Card displays recent financial transactions with details, helping users track their spending and income activity.
+
+## Preview
+<VectorMotionBlock group="finance" bid="TransactionsCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-transactions-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-transactions-card.tsx" title="Finance Transactions Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    newTransactionsCount: {
+      type: 'string' 
+    },
+    transactions: {
+      type: 'Transaction[]' ,
+      schema: {
+            "id": {
+                  "type": "number",
+                  "optional": false
+            },
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "date": {
+                  "type": "string",
+                  "optional": false
+            },
+            "amount": {
+                  "type": "string",
+                  "optional": false
+            },
+            "icon": {
+                  "type": "LucideIcon",
+                  "optional": false
+            },
+            "type": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    },
+    sparkData: {
+      type: 'SparkData[]' ,
+      schema: {
+            "value": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying transaction history with animated visualizations and dark mode support.

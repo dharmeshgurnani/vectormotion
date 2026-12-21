@@ -1,0 +1,59 @@
+﻿---
+title: Ambulance Status Card - Emergency Services
+description: Monitor ambulance fleet status and emergency response availability. Track vehicle locations and response times.
+---
+
+# Ambulance Status Card
+The Ambulance Status Card Monitor ambulance fleet status and availability in real-time.
+
+## Preview
+<VectorMotionBlock group="medical" bid="AmbulanceStatusCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/ambulance-status-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/ambulance-status-card.tsx" title="Ambulance Status Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    activeUnit: {
+      type: 'UnitData' 
+    },
+    availableUnits: {
+      type: '{' 
+    },
+    bls: {
+      type: 'number' 
+    },
+    als: {
+      type: 'number' 
+    },
+    critical: {
+      type: 'number' 
+    }
+  }}
+/>

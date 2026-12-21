@@ -1,0 +1,70 @@
+﻿---
+title: Patient Satisfaction Card - Quality of Care
+description: Monitor patient satisfaction scores and feedback. Track patient experience and care quality metrics.
+---
+
+# Patient Satisfaction Card
+The Patient Satisfaction Card Track patient satisfaction scores and feedback metrics.
+
+## Preview
+<VectorMotionBlock group="medical" bid="PatientSatisfactionCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/patient-satisfaction-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/medical/patient-satisfaction-card.tsx" title="Patient Satisfaction Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a demo card displaying medical metrics with animated visualizations and dark mode support.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    npsScore: {
+      description: 'The Net Promoter Score value.',
+      type: 'number' 
+    },
+    npsLabel: {
+      description: 'Label for NPS.',
+      type: 'string' 
+    },
+    npsTrend: {
+      description: 'The NPS trend value.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ReviewData[]' ,
+      schema: {
+            "score": {
+                  "type": "number",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

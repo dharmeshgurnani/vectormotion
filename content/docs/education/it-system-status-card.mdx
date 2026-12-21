@@ -1,0 +1,63 @@
+---
+title: IT System Status Card - Technical Infrastructure
+description: Monitor school IT systems and technology infrastructure status. Track system uptime and technical support metrics.
+---
+
+# IT System Status Card
+The IT System Status Card displays the status of key IT systems including LMS, WiFi, and email servers with status indicators.
+
+## Preview
+<VectorMotionBlock group="education" bid="ItSystemStatusCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/it-system-status-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/it-system-status-card.tsx" title="IT System Status Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps IT administrators monitor the health and status of critical educational technology systems.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'SystemData[]' ,
+      schema: {
+            "system": {
+                  "type": "string",
+                  "optional": false
+            },
+            "uptime": {
+                  "type": "number",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

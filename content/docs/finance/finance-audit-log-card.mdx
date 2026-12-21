@@ -1,0 +1,90 @@
+---
+title: Audit Log Card - Compliance Tracking
+description: Monitor audit trails and compliance logging. Track system changes and user activities for regulatory compliance.
+---
+
+# Finance Audit Log Card
+The Finance Audit Log Card displays recent financial system activities and changes, providing transparency and accountability for financial operations.
+
+## Preview
+<VectorMotionBlock group="finance" bid="AuditLogCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-audit-log-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-audit-log-card.tsx" title="Finance Audit Log Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    eventCount: {
+      type: 'number' 
+    },
+    eventLabel: {
+      type: 'string' 
+    },
+    activityData: {
+      type: 'ActivityData[]' ,
+      schema: {
+            "time": {
+                  "type": "string",
+                  "optional": false
+            },
+            "events": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    },
+    logs: {
+      type: 'Log[]' ,
+      schema: {
+            "id": {
+                  "type": "number",
+                  "optional": false
+            },
+            "action": {
+                  "type": "string",
+                  "optional": false
+            },
+            "user": {
+                  "type": "string",
+                  "optional": false
+            },
+            "time": {
+                  "type": "string",
+                  "optional": false
+            },
+            "iconName": {
+                  "type": "string",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

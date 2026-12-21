@@ -1,0 +1,47 @@
+﻿---
+title: Conversion Rate Card - Sales Performance
+description: Track conversion rate metrics across channels and campaigns. Monitor sales funnel performance and identify growth opportunities.
+---
+
+# Conversion Rate Card
+The Conversion Rate Card Monitor conversion funnel and rate optimization.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="ConversionRateCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/conversion-rate-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/conversion-rate-card.tsx" title="Conversion Rate Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    rate: {
+      description: 'The rate or percentage value.',
+      type: 'string' 
+    },
+    change: {
+      type: 'number' 
+    }
+  }}
+/>

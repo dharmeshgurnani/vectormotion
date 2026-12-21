@@ -1,0 +1,100 @@
+---
+title: Cash Flow Card - Cash Management
+description: Monitor cash inflows and outflows. Track cash position and liquidity metrics.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Cash Flow"
+  currentValue:
+    type: string
+    description: 'The current cash flow value.'
+    default: "$6,200"
+  statusLabel:
+    type: string
+    description: 'The status label, like "Inflow".'
+    default: "Inflow"
+  savingsRate:
+    type: string
+    description: 'The savings rate.'
+    default: "43%"
+  data:
+    type: CashFlowData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance Cash Flow Card
+The Finance Cash Flow Card tracks the movement of cash in and out of the business, helping teams understand liquidity and financial health.
+
+## Preview
+<VectorMotionBlock group="finance" bid="CashFlowCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-cash-flow-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-cash-flow-card.tsx" title="Finance Cash Flow Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    currentValue: {
+      type: 'string' 
+    },
+    statusLabel: {
+      type: 'string' 
+    },
+    savingsRate: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'CashFlowData[]' ,
+      schema: {
+            "month": {
+                  "type": "string",
+                  "optional": false
+            },
+            "income": {
+                  "type": "number",
+                  "optional": false
+            },
+            "expense": {
+                  "type": "number",
+                  "optional": false
+            },
+            "net": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

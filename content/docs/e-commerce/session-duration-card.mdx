@@ -1,0 +1,73 @@
+﻿---
+title: Session Duration Card - User Engagement
+description: Monitor average session duration and user engagement time. Track visitor attention and content effectiveness.
+---
+
+# Session Duration Card
+The Session Duration Card Monitor user engagement time and session length.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="SessionDurationCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/session-duration-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/session-duration-card.tsx" title="Session Duration Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    averageSessionTime: {
+      description: 'The average session time duration.',
+      type: 'string' 
+    },
+    sessionTimeChange: {
+      description: 'The change in session time.',
+      type: 'number' 
+    },
+    segments: {
+      description: 'Array of segment data.',
+      type: 'Segment[]' ,
+      schema: {
+            "segment": {
+                  "type": "string",
+                  "optional": false
+            },
+            "duration": {
+                  "type": "string",
+                  "optional": false
+            },
+            "seconds": {
+                  "type": "number",
+                  "optional": false
+            },
+            "engagement": {
+                  "type": "\"low\" | \"medium\" | \"high\"",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

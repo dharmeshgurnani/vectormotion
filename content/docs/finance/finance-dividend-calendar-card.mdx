@@ -1,0 +1,112 @@
+---
+title: Dividend Calendar Card - Dividend Tracking
+description: Monitor dividend payments and schedules. Track dividend history and investor returns.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Dividends"
+  totalPayout:
+    type: string
+    description: 'The total estimated payout.'
+    default: "$145.2"
+  payoutLabel:
+    type: string
+    description: 'The label for the payout.'
+    default: "Est. Payout"
+  dividends:
+    type: DividendDate[]
+    description: 'An array of dividend dates.'
+  chartData:
+    type: ChartData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance Dividend Calendar Card
+The Finance Dividend Calendar Card displays upcoming dividend payment dates and amounts, helping investors manage their dividend income.
+
+## Preview
+<VectorMotionBlock group="finance" bid="DividendCalendarCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-dividend-calendar-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-dividend-calendar-card.tsx" title="Finance Dividend Calendar Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    totalPayout: {
+      type: 'string' 
+    },
+    payoutLabel: {
+      type: 'string' 
+    },
+    dividends: {
+      type: 'DividendDate[]' ,
+      schema: {
+            "id": {
+                  "type": "number",
+                  "optional": false
+            },
+            "symbol": {
+                  "type": "string",
+                  "optional": false
+            },
+            "amount": {
+                  "type": "string",
+                  "optional": false
+            },
+            "payDate": {
+                  "type": "string",
+                  "optional": false
+            },
+            "status": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    },
+    chartData: {
+      type: 'ChartData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

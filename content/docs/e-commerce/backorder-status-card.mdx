@@ -1,0 +1,61 @@
+﻿---
+title: Backorder Status Card - Inventory Management
+description: Track backorder status, fulfillment timelines, and inventory availability. Monitor customer order fulfillment and supply chain performance.
+---
+
+# Backorder Status Card
+The Backorder Status Card Track backorder status and fulfillment timeline.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="BackorderStatusCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/backorder-status-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/backorder-status-card.tsx" title="Backorder Status Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    totalBackorders: {
+      description: 'The total number of backorder items.',
+      type: 'number' 
+    },
+    items: {
+      type: 'BackorderItem[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "quantity": {
+                  "type": "number",
+                  "optional": false
+            },
+            "eta": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

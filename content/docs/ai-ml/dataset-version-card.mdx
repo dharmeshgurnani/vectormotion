@@ -1,0 +1,80 @@
+---
+title: Dataset Version Card - Training Data Management
+description: Track dataset versions, lineage, and schema changes. Manage training data versions and ensure reproducibility in machine learning experiments.
+---
+
+# Dataset Version Card
+The Dataset Version Card displays dataset version information, helping teams manage data versioning and track which datasets are used for training and evaluation.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="DatasetVersionCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/dataset-version-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/dataset-version-card.tsx" title="Dataset Version Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    version: {
+      type: 'string' 
+    },
+    commitHash: {
+      type: 'string' 
+    },
+    events: {
+      type: 'VersionEvent[]' ,
+      schema: {
+            "id": {
+                  "type": "number",
+                  "optional": false
+            },
+            "title": {
+                  "type": "string",
+                  "optional": false
+            },
+            "description": {
+                  "type": "React.ReactNode",
+                  "optional": false
+            },
+            "meta": {
+                  "type": "string",
+                  "optional": false
+            },
+            "isActive": {
+                  "type": "boolean",
+                  "optional": false
+            },
+            "iconColorClass": {
+                  "type": "string",
+                  "optional": false
+            },
+            "borderColorClass": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying dataset version information with animated visualizations and dark mode support.

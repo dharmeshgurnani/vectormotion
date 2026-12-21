@@ -1,0 +1,82 @@
+---
+title: Return on Equity Card - Shareholder Returns
+description: Monitor return on equity and shareholder value. Track ROE performance and value creation.
+---
+
+# Finance ROE Card
+The Finance ROE Card displays Return on Equity metrics, measuring the profitability generated from shareholders' equity.
+
+## Preview
+<VectorMotionBlock group="finance" bid="ROECard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-roe-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-roe-card.tsx" title="Finance ROE Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    roeLabel: {
+      type: 'string' 
+    },
+    roeStatus: {
+      type: 'string' 
+    },
+    leverageLabel: {
+      type: 'string' 
+    },
+    leverageStatus: {
+      type: 'string' 
+    },
+    equityLabel: {
+      type: 'string' 
+    },
+    equityStatus: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ROEData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying ROE metrics with animated visualizations and dark mode support.

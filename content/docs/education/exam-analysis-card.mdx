@@ -1,0 +1,63 @@
+---
+title: Exam Analysis Card - Assessment Results
+description: Analyze exam results and assessment performance. Monitor standardized test scores and learning outcome metrics.
+---
+
+# Exam Analysis Card
+The Exam Analysis Card displays exam statistics with grade distribution bars and average score information.
+
+## Preview
+<VectorMotionBlock group="education" bid="ExamAnalysisCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/exam-analysis-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/exam-analysis-card.tsx" title="Exam Analysis Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps educators analyze exam performance, showing grade distribution and average scores for assessment insights.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    avgLabel: {
+      description: 'Label describing the average score context.',
+      type: 'string' 
+    },
+    avgScore: {
+      description: 'The average score across all quizzes.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ExamData[]' ,
+      schema: {
+            "grade": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

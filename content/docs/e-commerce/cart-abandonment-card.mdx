@@ -1,0 +1,47 @@
+﻿---
+title: Cart Abandonment Card - Conversion Analysis
+description: Monitor shopping cart abandonment rates and loss reasons. Identify conversion bottlenecks and improve checkout experience.
+---
+
+# Cart Abandonment Card
+The Cart Abandonment Card Analyze abandoned cart rates and recovery opportunities.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="CartAbandonmentCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/cart-abandonment-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/cart-abandonment-card.tsx" title="Cart Abandonment Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    rate: {
+      description: 'The rate or percentage value.',
+      type: 'string' 
+    },
+    change: {
+      type: 'number' 
+    }
+  }}
+/>

@@ -1,0 +1,117 @@
+---
+title: Payroll Summary Card - HR Finance
+description: Monitor payroll summary and employee compensation. Track payroll expenses and labor costs.
+params:
+  isInteractive:
+    type: boolean
+    description: 'Whether the card should have interactive hover effects.'
+    default: true
+  className:
+    type: string
+    description: 'Additional CSS classes to apply to the component.'
+  title:
+    type: string
+    description: 'The main title displayed in the block header.'
+    default: "Payroll"
+  totalCost:
+    type: string
+    description: 'The total cost of payroll.'
+    default: "$142k"
+  employeeCount:
+    type: string
+    description: 'The number of employees.'
+    default: "24 Emp."
+  breakdown:
+    type: BreakdownItem[]
+    description: 'An array of breakdown items.'
+  data:
+    type: PayrollData[]
+    description: 'An array of data for the chart.'
+---
+
+# Finance Payroll Summary Card
+The Finance Payroll Summary Card displays payroll expenses and employee compensation data, helping HR and finance teams manage labor costs.
+
+## Preview
+<VectorMotionBlock group="finance" bid="PayrollSummaryCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/finance-payroll-summary-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/finance/finance-payroll-summary-card.tsx" title="Finance Payroll Summary Card" />
+
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    isInteractive: {
+      description: 'Whether the card should have interactive hover effects.',
+      type: 'boolean' 
+    },
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    totalCost: {
+      type: 'string' 
+    },
+    employeeCount: {
+      type: 'string' 
+    },
+    breakdown: {
+      type: 'BreakdownItem[]' ,
+      schema: {
+            "dept": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            },
+            "cost": {
+                  "type": "string",
+                  "optional": false
+            },
+            "growth": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'PayrollData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "eng": {
+                  "type": "number",
+                  "optional": false
+            },
+            "sales": {
+                  "type": "number",
+                  "optional": false
+            },
+            "ops": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

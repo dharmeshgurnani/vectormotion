@@ -1,0 +1,65 @@
+﻿---
+title: Daily Sales Card - Revenue Dashboard
+description: Monitor daily sales revenue and sales trends. Track daily performance and forecast revenue with interactive charts.
+---
+
+# Daily Sales Card
+The Daily Sales Card Track real-time daily sales with hourly trends and performance metrics.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="DailySalesCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/daily-sales-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/daily-sales-card.tsx" title="Daily Sales Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    sales: {
+      description: 'The sales amount.',
+      type: 'string' 
+    },
+    salesChange: {
+      description: 'The change in sales amount.',
+      type: 'number' 
+    },
+    salesData: {
+      description: 'Array of sales data points.',
+      type: 'SalesData[]' ,
+      schema: {
+            "hour": {
+                  "type": "string",
+                  "optional": false
+            },
+            "sales": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

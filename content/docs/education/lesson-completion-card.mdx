@@ -1,0 +1,70 @@
+---
+title: Lesson Completion Card - Learning Progress
+description: Monitor lesson completion rates and student learning progress. Track course progression and module completion.
+---
+
+# Lesson Completion Card
+The Lesson Completion Card displays lessons completed today with checkmarks and visual indicators for completion status.
+
+## Preview
+<VectorMotionBlock group="education" bid="LessonCompletionCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/lesson-completion-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/lesson-completion-card.tsx" title="Lesson Completion Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps students track their daily lesson completion, providing motivation and progress visibility.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    completedCount: {
+      description: 'The count of completed items.',
+      type: 'string' 
+    },
+    statusLabel: {
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'CompletionData[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            },
+            "fill": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

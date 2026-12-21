@@ -1,0 +1,47 @@
+﻿---
+title: Customer Lifetime Value Card - Revenue Analytics
+description: Monitor customer lifetime value (CLV) and customer profitability. Analyze retention value and long-term customer relationships.
+---
+
+# Customer Lifetime Value Card
+The Customer Lifetime Value Card Analyze customer lifetime value and revenue potential.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="CustomerLifetimeValueCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/customer-lifetime-value-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/customer-lifetime-value-card.tsx" title="Customer Lifetime Value Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    value: {
+      description: 'The primary value or metric displayed.',
+      type: 'string' 
+    },
+    change: {
+      type: 'number' 
+    }
+  }}
+/>

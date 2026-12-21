@@ -1,0 +1,70 @@
+---
+title: Class Participation Card - Engagement Metrics
+description: Monitor student class participation and engagement levels. Track discussion participation and active learning metrics.
+---
+
+# Class Participation Card
+The Class Participation Card displays student participation and engagement scores with a visual progress bar.
+
+## Preview
+<VectorMotionBlock group="education" bid="ClassParticipationCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/class-participation-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/class-participation-card.tsx" title="Class Participation Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps track and visualize student participation levels in class activities, encouraging active engagement.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    scoreLabel: {
+      type: 'string' 
+    },
+    scoreValue: {
+      description: 'The score or rating value.',
+      type: 'string' 
+    },
+    scoreStatus: {
+      description: 'The status or level of the score.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ParticipationData[]' ,
+      schema: {
+            "session": {
+                  "type": "number",
+                  "optional": false
+            },
+            "score": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

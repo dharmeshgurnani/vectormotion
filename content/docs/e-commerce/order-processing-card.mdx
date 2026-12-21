@@ -1,0 +1,61 @@
+﻿---
+title: Order Processing Card - Fulfillment Status
+description: Track order processing pipeline and status tracking. Monitor order flow from placement to fulfillment.
+---
+
+# Order Processing Card
+The Order Processing Card Track order status and processing workflow.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="OrderProcessingCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/order-processing-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/order-processing-card.tsx" title="Order Processing Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    statuses: {
+      description: 'Array of status items.',
+      type: 'Status[]' ,
+      schema: {
+            "status": {
+                  "type": "string",
+                  "optional": false
+            },
+            "count": {
+                  "type": "number",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

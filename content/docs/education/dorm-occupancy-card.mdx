@@ -1,0 +1,63 @@
+---
+title: Dorm Occupancy Card - Housing Management
+description: Track residential facility occupancy and capacity. Monitor dormitory assignments and housing utilization.
+---
+
+# Dorm Occupancy Card
+The Dorm Occupancy Card displays dormitory and housing occupancy rates across different residence halls.
+
+## Preview
+<VectorMotionBlock group="education" bid="DormOccupancyCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/dorm-occupancy-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/education/dorm-occupancy-card.tsx" title="Dorm Occupancy Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component helps housing administrators track dormitory occupancy rates and manage residential facilities effectively.
+
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    subtitle: {
+      description: 'The subtitle displayed below the title.',
+      type: 'string' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'OccupancyData[]' ,
+      schema: {
+            "hall": {
+                  "type": "string",
+                  "optional": false
+            },
+            "occupancy": {
+                  "type": "number",
+                  "optional": false
+            },
+            "color": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

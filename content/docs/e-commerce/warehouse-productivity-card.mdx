@@ -1,0 +1,68 @@
+﻿---
+title: Warehouse Productivity Card - Efficiency Metrics
+description: Track warehouse productivity and order processing speed. Monitor fulfillment efficiency and labor productivity.
+---
+
+# Warehouse Productivity Card
+The Warehouse Productivity Card Monitor operational efficiency and productivity metrics.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="WarehouseProductivityCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/warehouse-productivity-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/warehouse-productivity-card.tsx" title="Warehouse Productivity Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    overallEfficiency: {
+      description: 'The overall efficiency percentage.',
+      type: 'string' 
+    },
+    metrics: {
+      type: 'Metric[]' ,
+      schema: {
+            "metric": {
+                  "type": "string",
+                  "optional": false
+            },
+            "value": {
+                  "type": "number",
+                  "optional": false
+            },
+            "target": {
+                  "type": "number",
+                  "optional": false
+            },
+            "unit": {
+                  "type": "string",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>

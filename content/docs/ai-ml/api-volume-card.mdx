@@ -1,0 +1,67 @@
+---
+title: API Volume Card - Request Monitoring Dashboard
+description: Monitor API request volume, throughput, and usage patterns in real-time. Track peak usage times and optimize API performance with interactive analytics.
+---
+
+# API Volume Card
+The API Volume Card tracks API request volume for machine learning inference endpoints, helping teams monitor usage patterns and capacity.
+
+## Preview
+<VectorMotionBlock group="ai-ml" bid="APIVolumeCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    ``` bash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/api-volume-card.json
+    ```
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/ai-ml/api-volume-card.tsx" title="API Volume Card" />
+  </Tab>
+</Tabs>
+
+## Props
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    totalVolume: {
+      type: 'string' 
+    },
+    trend: {
+      type: 'string' 
+    },
+    trendIcon: {
+      type: 'React.ElementType' 
+    },
+    data: {
+      description: 'Array of data points for the visualization.',
+      type: 'ApiVolumeData[]' ,
+      schema: {
+            "time": {
+                  "type": "string",
+                  "optional": false
+            },
+            "req": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    },
+    peakVolume: {
+      type: 'string' 
+    }
+  }}
+/>
+
+## Usage
+
+This component is a demo card displaying API volume metrics with animated visualizations and dark mode support.

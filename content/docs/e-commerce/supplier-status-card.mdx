@@ -1,0 +1,73 @@
+﻿---
+title: Supplier Status Card - Supply Chain
+description: Monitor supplier performance and supply chain status. Track supplier reliability and delivery performance.
+---
+
+# Supplier Status Card
+The Supplier Status Card Track supplier performance and delivery metrics.
+
+## Preview
+<VectorMotionBlock group="e-commerce" bid="SupplierStatusCard" />
+
+## Installation
+<Tabs items={['CLI', 'Manual']}>
+  <Tab value="CLI">
+    `ash
+    npx shadcn@latest add https://vectormotion.dharmeshgurnani.com/registry/supplier-status-card.json
+    `
+  </Tab>
+  <Tab value="Manual">
+    <SourceCode filePath="src/components/vectormotion/blocks/e-commerce/supplier-status-card.tsx" title="Supplier Status Card" />
+  </Tab>
+</Tabs>
+
+## Usage
+
+This component is a data-rich dashboard card displaying e-commerce metrics with animated visualizations and dark mode support. Perfect for dashboards, landing pages, and analytics interfaces.
+
+
+<TypeTable
+  type={{
+    className: {
+      description: 'Additional CSS classes to apply to the component.',
+      type: 'string' 
+    },
+    title: {
+      description: 'The main title displayed in the block header.',
+      type: 'string' 
+    },
+    description: {
+      type: 'string' 
+    },
+    onTimeDelivery: {
+      description: 'The on-time delivery percentage.',
+      type: 'string' 
+    },
+    activeOrders: {
+      description: 'The count of active orders.',
+      type: 'number' 
+    },
+    suppliers: {
+      description: 'Array of supplier data.',
+      type: 'Supplier[]' ,
+      schema: {
+            "name": {
+                  "type": "string",
+                  "optional": false
+            },
+            "status": {
+                  "type": "\"on-time\" | \"delayed\"",
+                  "optional": false
+            },
+            "orders": {
+                  "type": "number",
+                  "optional": false
+            },
+            "onTime": {
+                  "type": "number",
+                  "optional": false
+            }
+      }
+    }
+  }}
+/>
